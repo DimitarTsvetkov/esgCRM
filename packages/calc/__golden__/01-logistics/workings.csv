@@ -1,0 +1,7 @@
+id,activity,quantity,unit,energy_conversion,tj,co2_kg_per_tj,ch4_kg_per_tj,n2o_kg_per_tj,scope,kg_co2e,biogenic_co2_kg,factor_source
+A1,"Diesel, own trucks (fuel cards)",48000,l,36 MJ/l (RED II Annex III),1.728000,74930,2.45,4.82,1,131879.007360000,0,BG NID 2026 Table 84 (2024)
+A2,"Petrol, delivery vans",6500,l,32 MJ/l (RED II Annex III),0.208000,71850,11.25,1.33,1,15090.054720000,0,BG NID 2026 Table 84 (2024)
+A3,"Natural gas, warehouse heating (billed gross kWh)",85000,kWh_gcv,3.6 MJ/kWh x 0.9 net/gross (NID p.78),0.27540000,55913.0,5,0.1,1,15446.993220000,0,BG NID 2026 Tables 27-29
+A4,"Wood pellets, office stove",2000,kg,15.6 MJ/kg (IPCC 2006 T1.2),0.0312000,112000,300,4,1,286.79040000,3494.4000000,"BG NID 2026 Tables 23, 28-29"
+A5,"Electricity, depot and office (location-based)",120000,kWh,,,,,,2 location,23400,0,EEA 2025: 195 gCO2e/kWh
+A5,"Electricity, depot and office (market-based, residual mix)",120000,kWh,,,,,,2 market,44617.20,0,AIB 2025: 371.81 gCO2/kWh

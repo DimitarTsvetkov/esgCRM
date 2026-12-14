@@ -1,0 +1,19 @@
+{
+  "name": "@esg/validation",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Bulgarian and EU identifiers and classifications: ЕИК, SME size band, NACE Rev. 2.1",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./nace": "./src/nace.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0"
+  }
+}

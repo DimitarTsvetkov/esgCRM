@@ -1,0 +1,623 @@
+# Voluntary Standard (VS) for sustainability reporting by undertakings, Basic Module.
+# Source: Commission Delegated Regulation (EU) 2026/1560, Annex I, paragraphs 27–43 (Basic Module).
+# https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601560 (read 13 Dec 2026)
+#
+# This file is the single source of every question in the questionnaire. Change it, then run
+# `pnpm --filter @esg/catalogue catalogue:build` to regenerate src/vs-2026.json (a test checks
+# that both match). Never remove or rename a datapoint code once released: answers are stored by
+# code. Add a new catalogue version instead.
+#
+# Field reference
+#   code            stable id, "<disclosure>.<name>"
+#   para            Annex I paragraph the datapoint comes from
+#   type            number | integer | percent | text | longtext | yesno | select | url | table
+#   unit            shown next to number fields (MWh, t CO2e, m3, t, EUR, h)
+#   conditional     true when Annex I says "if applicable" / "where" / "if any" (para 15): the
+#                   company may mark it "not applicable" with a reason
+#   smallVoluntary  voluntary for undertakings with 10 or fewer employees (paras 32, 36–39)
+#   annexII         inside the value-chain cap (Annex II), [verify] against the Annex II text
+#   source          manual | profile | calc: where a suggested value can come from
+#   prefill         key of the suggested value (see apps/web/src/lib/questionnaire.ts)
+#   columns/rows    for tables; rows given = fixed rows, otherwise the company adds rows
+
+id: vs-2026
+version: 1
+title_en: Voluntary Standard, Basic Module
+title_bg: Доброволен стандарт, основен модул
+source: Commission Delegated Regulation (EU) 2026/1560, Annex I
+
+sections:
+  - code: B1
+    para: "27–28"
+    title_en: Basis for preparation
+    title_bg: Основа за изготвяне
+    intro_en: Who the report is about and how it was prepared. Most answers come from your company profile.
+    intro_bg: За кого е отчетът и как е изготвен. Повечето отговори идват от профила на компанията.
+    datapoints:
+      - code: B1.option
+        para: "27(a)"
+        type: select
+        options: [basic]
+        source: manual
+        label_en: Which modules does the report use?
+        label_bg: Кои модули използва отчетът?
+        help_en: The app prepares the Basic Module (option A). The Comprehensive Module comes later.
+        help_bg: Приложението изготвя основния модул (вариант А). Разширеният модул предстои.
+        option_labels:
+          basic: { en: Basic Module only (option A), bg: Само основен модул (вариант А) }
+      - code: B1.basis
+        para: "27(c)"
+        type: select
+        options: [individual, consolidated]
+        source: manual
+        label_en: Is the report for the company alone or for a group?
+        label_bg: Отчетът за самата компания ли е или за група?
+        help_en: Choose "consolidated" only if the report also covers your subsidiaries.
+        help_bg: Изберете „консолидиран“ само ако отчетът обхваща и дъщерните ви дружества.
+        option_labels:
+          individual: { en: Individual (this company only), bg: Индивидуален (само тази компания) }
+          consolidated:
+            { en: Consolidated (with subsidiaries), bg: Консолидиран (с дъщерните дружества) }
+      - code: B1.subsidiaries
+        para: "27(d)"
+        type: table
+        conditional: true
+        source: manual
+        label_en: Subsidiaries included in the report
+        label_bg: Дъщерни дружества, включени в отчета
+        help_en: Only for a consolidated report. Give each subsidiary's name and registered address.
+        help_bg: Само за консолидиран отчет. Посочете името и седалището на всяко дъщерно дружество.
+        columns:
+          - { key: name, type: text, required: true, en: Name, bg: Име }
+          - {
+              key: address,
+              type: text,
+              required: true,
+              en: Registered address,
+              bg: Седалище и адрес на управление,
+            }
+      - code: B1.legal_form
+        para: "27(e)(i)"
+        type: select
+        options: [et, eood, ood, ead, ad, kd, kda, sd, coop, other]
+        source: manual
+        label_en: Legal form
+        label_bg: Правна форма
+        option_labels:
+          et: { en: Sole trader (ET), bg: ЕТ }
+          eood: { en: Single-member Ltd (EOOD), bg: ЕООД }
+          ood: { en: Ltd (OOD), bg: ООД }
+          ead: { en: Single-member JSC (EAD), bg: ЕАД }
+          ad: { en: Joint-stock company (AD), bg: АД }
+          kd: { en: Limited partnership (KD), bg: КД }
+          kda: { en: Partnership limited by shares (KDA), bg: КДА }
+          sd: { en: General partnership (SD), bg: СД }
+          coop: { en: Cooperative, bg: Кооперация }
+          other: { en: Other, bg: Друга }
+      - code: B1.nace
+        para: "27(e)(ii)"
+        type: text
+        source: profile
+        prefill: profile.nace
+        label_en: NACE code(s) of your activity
+        label_bg: Код(ове) по NACE (КИД) на дейността
+        help_en: Separate several codes with commas, main activity first.
+        help_bg: Разделете няколко кода със запетая, основната дейност първа.
+      - code: B1.balance_sheet_eur
+        para: "27(e)(iii)"
+        type: number
+        unit: EUR
+        source: manual
+        label_en: Balance sheet total
+        label_bg: Сума на баланса
+        help_en: From your annual financial statements for the reporting year.
+        help_bg: От годишния финансов отчет за отчетната година.
+      - code: B1.turnover_eur
+        para: "27(e)(iv)"
+        type: number
+        unit: EUR
+        source: profile
+        prefill: profile.turnover
+        label_en: Turnover
+        label_bg: Нетни приходи от продажби (оборот)
+        help_en: Net revenue for the reporting year, from your financial statements.
+        help_bg: Нетните приходи за отчетната година от финансовия отчет.
+      - code: B1.employees_basis
+        para: "27(e)(v)"
+        type: select
+        options: [headcount, fte]
+        source: manual
+        label_en: How do you count employees in this report?
+        label_bg: Как броите служителите в този отчет?
+        help_en: Use the same way of counting in B1 and B8.
+        help_bg: Използвайте един и същ начин на броене в B1 и B8.
+        option_labels:
+          headcount: { en: Headcount (number of people), bg: Брой хора }
+          fte: { en: Full-time equivalents (FTE), bg: Еквивалент на пълно работно време }
+      - code: B1.employees
+        para: "27(e)(v)"
+        type: number
+        source: profile
+        prefill: profile.employees
+        label_en: Number of employees
+        label_bg: Брой служители
+        help_en: At the end of the reporting year, or the average over the year.
+        help_bg: Към края на отчетната година или средно за годината.
+      - code: B1.country
+        para: "27(e)(vi)"
+        type: text
+        source: profile
+        prefill: profile.country
+        label_en: Main country of operations
+        label_bg: Основна държава на дейност
+      - code: B1.significant_assets
+        para: "27(e)(vi)"
+        type: text
+        source: manual
+        label_en: Where are your significant assets?
+        label_bg: Къде са значимите ви активи?
+        help_en: For example "Sofia warehouse and truck fleet based in Plovdiv".
+        help_bg: Например „склад в София и автопарк, базиран в Пловдив“.
+      - code: B1.sites
+        para: "27(e)(vii)"
+        type: table
+        source: profile
+        prefill: profile.sites
+        annexII: true
+        label_en: Sites you own, lease or manage
+        label_bg: Обекти, които притежавате, наемате или управлявате
+        help_en: The geolocation is the latitude and longitude, for example "42.6977, 23.3219". You can copy it from any online map.
+        help_bg: Геолокацията е географската ширина и дължина, например „42.6977, 23.3219“. Можете да я копирате от онлайн карта.
+        columns:
+          - { key: name, type: text, required: true, en: Site, bg: Обект }
+          - { key: address, type: text, en: Address, bg: Адрес }
+          - { key: geo, type: text, en: Geolocation, bg: Геолокация }
+      - code: B1.certifications
+        para: "28"
+        type: table
+        conditional: true
+        source: manual
+        label_en: Sustainability certifications or labels
+        label_bg: Сертификати или етикети за устойчивост
+        help_en: Only if you have any, for example ISO 14001 or EMAS. Give who issued it, the date and the rating, where there is one.
+        help_bg: Само ако имате такива, например ISO 14001 или EMAS. Посочете кой ги е издал, датата и оценката, ако има.
+        columns:
+          - {
+              key: name,
+              type: text,
+              required: true,
+              en: Certification or label,
+              bg: Сертификат или етикет,
+            }
+          - { key: issuer, type: text, en: Issued by, bg: Издаден от }
+          - { key: date, type: text, en: Date, bg: Дата }
+          - { key: rating, type: text, en: Rating, bg: Оценка }
+
+  - code: B2
+    para: "29–30"
+    title_en: Practices, policies and future initiatives
+    title_bg: Практики, политики и бъдещи инициативи
+    intro_en: For each topic, tick what you already have. A short description helps readers. Leave a topic empty if you have nothing on it yet.
+    intro_bg: За всяка тема отбележете какво вече имате. Кратко описание помага на читателите. Оставете темата празна, ако още нямате нищо по нея.
+    datapoints:
+      - code: B2.topics
+        para: "29"
+        type: table
+        source: manual
+        label_en: Practices, policies, initiatives and targets by topic
+        label_bg: Практики, политики, инициативи и цели по теми
+        help_en: A practice is something you do, for example cutting electricity use. A policy is a written rule. Public means anyone can read it. Targets are how you check the policy works.
+        help_bg: Практика е нещо, което правите, например намаляване на потреблението на ток. Политика е писмено правило. Публична означава, че всеки може да я прочете. Целите показват дали политиката работи.
+        rows:
+          - { key: climate, en: Climate change, bg: Изменение на климата }
+          - { key: pollution, en: Pollution, bg: Замърсяване }
+          - { key: water, en: Water, bg: Вода }
+          - {
+              key: biodiversity,
+              en: Biodiversity and ecosystems,
+              bg: Биологично разнообразие и екосистеми,
+            }
+          - {
+              key: circular,
+              en: Circular economy and resource use,
+              bg: Кръгова икономика и използване на ресурси,
+            }
+          - {
+              key: workforce,
+              en: Own workforce and workers in the value chain,
+              bg: Собствен персонал и работници във веригата на стойността,
+            }
+          - { key: communities, en: Affected communities, bg: Засегнати общности }
+          - { key: consumers, en: Consumers and end-users, bg: Потребители и крайни ползватели }
+          - { key: conduct, en: Business conduct, bg: Бизнес поведение }
+        columns:
+          - { key: practice, type: bool, en: Practices, bg: Практики }
+          - { key: policy, type: bool, en: Policy, bg: Политика }
+          - { key: public, type: bool, en: Policy is public, bg: Политиката е публична }
+          - { key: initiative, type: bool, en: Future initiatives, bg: Бъдещи инициативи }
+          - { key: target, type: bool, en: Targets, bg: Цели }
+          - { key: note, type: text, en: Short description, bg: Кратко описание }
+
+  - code: B3
+    para: "31–33"
+    title_en: Energy and greenhouse gas emissions
+    title_bg: Енергия и емисии на парникови газове
+    intro_en: Suggested values come from your bank statements, quantities and the latest footprint calculation for the year.
+    intro_bg: Предложените стойности идват от банковите извлечения, количествата и последното изчисление на отпечатъка за годината.
+    datapoints:
+      - code: B3.energy
+        para: "32"
+        type: table
+        smallVoluntary: true
+        annexII: true
+        source: calc
+        prefill: calc.energy
+        label_en: Energy consumption
+        label_bg: Потребление на енергия
+        help_en: Total in MWh. Split into renewable and non-renewable only if you can get it, for example from your electricity bills. Electricity from the grid counts as non-renewable unless your supplier shows a renewable share.
+        help_bg: Общо в MWh. Разделете на възобновяема и невъзобновяема само ако имате данните, например от сметките за ток. Токът от мрежата се води невъзобновяем, освен ако доставчикът ви показва дял от възобновяеми източници.
+        rows:
+          - {
+              key: electricity,
+              en: Electricity (as on utility bills),
+              bg: Електроенергия (по сметките),
+            }
+          - { key: fuels, en: Fuels, bg: Горива }
+        columns:
+          - { key: renewable_mwh, type: number, unit: MWh, en: Renewable, bg: Възобновяема }
+          - {
+              key: nonrenewable_mwh,
+              type: number,
+              unit: MWh,
+              en: Non-renewable,
+              bg: Невъзобновяема,
+            }
+          - { key: total_mwh, type: number, unit: MWh, required: true, en: Total, bg: Общо }
+      - code: B3.scope1_t
+        para: "33(a)"
+        type: number
+        unit: t CO2e
+        smallVoluntary: true
+        annexII: true
+        source: calc
+        prefill: calc.scope1
+        label_en: Scope 1 emissions
+        label_bg: Емисии от Обхват 1
+        help_en: Direct emissions from fuels you burn, gross, in tonnes CO2e (GHG Protocol). Offsets are never deducted.
+        help_bg: Преките емисии от изгаряните от вас горива, брутно, в тонове CO2e (GHG Protocol). Компенсациите никога не се приспадат.
+      - code: B3.scope2_location_t
+        para: "33(b)"
+        type: number
+        unit: t CO2e
+        smallVoluntary: true
+        annexII: true
+        source: calc
+        prefill: calc.scope2_location
+        label_en: Scope 2 emissions (location-based)
+        label_bg: Емисии от Обхват 2 (на база местоположение)
+        help_en: Emissions from the electricity and heat you buy, using the Bulgarian grid average, in tonnes CO2e.
+        help_bg: Емисиите от купената електроенергия и топлина по средния коефициент на българската мрежа, в тонове CO2e.
+
+  - code: B4
+    para: "34"
+    title_en: Pollution of air, water and soil
+    title_bg: Замърсяване на въздуха, водата и почвата
+    intro_en: Only pollutants you already report to an authority by law, or under an environmental management system such as EMAS.
+    intro_bg: Само замърсители, за които вече отчитате пред институция по закон или по система за управление на околната среда като EMAS.
+    datapoints:
+      - code: B4.pollutants
+        para: "34"
+        type: table
+        conditional: true
+        annexII: true
+        source: manual
+        label_en: Pollutants emitted
+        label_bg: Изпуснати замърсители
+        help_en: Mark this not applicable if you do not report any pollutants to an authority, for example to the Executive Environment Agency (ИАОС).
+        help_bg: Отбележете „не се отнася“, ако не отчитате замърсители пред институция, например пред ИАОС.
+        columns:
+          - { key: pollutant, type: text, required: true, en: Pollutant, bg: Замърсител }
+          - {
+              key: medium,
+              type: select,
+              options: [air, water, soil],
+              required: true,
+              en: Into,
+              bg: В,
+            }
+          - { key: amount, type: number, required: true, en: Amount, bg: Количество }
+          - { key: unit, type: text, required: true, en: Unit, bg: Мярка }
+        option_labels:
+          air: { en: Air, bg: Въздух }
+          water: { en: Water, bg: Вода }
+          soil: { en: Soil, bg: Почва }
+      - code: B4.public_link
+        para: "34"
+        type: url
+        conditional: true
+        source: manual
+        label_en: Link to where this is already public
+        label_bg: Връзка към мястото, където това вече е публично
+        help_en: If the figures are already published, you may give the link instead of repeating them.
+        help_bg: Ако данните вече са публикувани, можете да дадете връзката, вместо да ги повтаряте.
+
+  - code: B5
+    para: "35"
+    title_en: Biodiversity
+    title_bg: Биологично разнообразие
+    intro_en: Only if any of your sites is in or near a biodiversity-sensitive area, such as a Natura 2000 site.
+    intro_bg: Само ако някой ваш обект е във или близо до чувствителна за биологичното разнообразие зона, например зона по Натура 2000.
+    datapoints:
+      - code: B5.sites
+        para: "35"
+        type: table
+        conditional: true
+        annexII: true
+        source: manual
+        label_en: Sites in or near biodiversity-sensitive areas
+        label_bg: Обекти във или близо до чувствителни зони
+        help_en: You can check your sites on the Natura 2000 viewer of the European Environment Agency.
+        help_bg: Можете да проверите обектите си в картата на Натура 2000 на Европейската агенция за околна среда.
+        columns:
+          - { key: site, type: text, required: true, en: Site, bg: Обект }
+          - { key: area, type: text, required: true, en: Sensitive area, bg: Чувствителна зона }
+
+  - code: B6
+    para: "36–37"
+    title_en: Water
+    title_bg: Вода
+    intro_en: Use your water bills, or meter readings for your own wells.
+    intro_bg: Използвайте сметките за вода или показанията на водомерите за собствени кладенци.
+    datapoints:
+      - code: B6.withdrawal_m3
+        para: "36"
+        type: number
+        unit: m3
+        smallVoluntary: true
+        source: manual
+        label_en: Total water withdrawal
+        label_bg: Общо черпене на вода
+        help_en: All water you take in, from the mains, wells or surface water.
+        help_bg: "Цялата вода, която ползвате: от водопровода, кладенци или повърхностни води."
+      - code: B6.consumption_m3
+        para: "37"
+        type: number
+        unit: m3
+        conditional: true
+        smallVoluntary: true
+        source: manual
+        label_en: Water consumption
+        label_bg: Потребление на вода
+        help_en: Only if your production uses a lot of water. Consumption is withdrawal minus discharge.
+        help_bg: Само ако производството ви използва много вода. Потреблението е черпенето минус заустването.
+      - code: B6.consumption_stress_m3
+        para: "37"
+        type: number
+        unit: m3
+        conditional: true
+        smallVoluntary: true
+        source: manual
+        label_en: Water consumption at sites in water-stress areas
+        label_bg: Потребление на вода в обекти в райони с воден стрес
+        help_en: Only if some of your sites are in areas of high water stress.
+        help_bg: Само ако някои от обектите ви са в райони с висок воден стрес.
+
+  - code: B7
+    para: "38–39"
+    title_en: Resource use, circular economy and waste
+    title_bg: Използване на ресурси, кръгова икономика и отпадъци
+    intro_en: Your waste contractor's annual statement usually has these figures.
+    intro_bg: Годишната справка от фирмата за отпадъци обикновено съдържа тези данни.
+    datapoints:
+      - code: B7.circular
+        para: "38"
+        type: yesno
+        smallVoluntary: true
+        source: manual
+        label_en: Do you apply circular economy principles?
+        label_bg: Прилагате ли принципи на кръговата икономика?
+        help_en: For example repairing and reusing equipment, using recycled materials or designing products to last.
+        help_bg: Например ремонт и повторна употреба на оборудване, рециклирани материали или продукти с дълъг живот.
+      - code: B7.circular_how
+        para: "38"
+        type: longtext
+        conditional: true
+        smallVoluntary: true
+        source: manual
+        label_en: How do you apply them?
+        label_bg: Как ги прилагате?
+      - code: B7.waste_hazardous_t
+        para: "39(a)"
+        type: number
+        unit: t
+        smallVoluntary: true
+        annexII: true
+        source: manual
+        label_en: Hazardous waste
+        label_bg: Опасни отпадъци
+      - code: B7.waste_nonhazardous_t
+        para: "39(a)"
+        type: number
+        unit: t
+        smallVoluntary: true
+        annexII: true
+        source: manual
+        label_en: Non-hazardous waste
+        label_bg: Неопасни отпадъци
+      - code: B7.waste_diverted_pct
+        para: "39(b)"
+        type: percent
+        smallVoluntary: true
+        source: manual
+        label_en: Share of waste sent to recycling or prepared for reuse
+        label_bg: Дял на отпадъците, предадени за рециклиране или подготовка за повторна употреба
+      - code: B7.material_flows
+        para: "39(c)"
+        type: table
+        conditional: true
+        smallVoluntary: true
+        source: manual
+        label_en: Annual mass flow of relevant materials
+        label_bg: Годишен масов поток на основните материали
+        help_en: Only in sectors with significant material flows, such as manufacturing, construction or packaging.
+        help_bg: Само в сектори със значителни материални потоци, като производство, строителство или опаковки.
+        columns:
+          - { key: material, type: text, required: true, en: Material, bg: Материал }
+          - {
+              key: tonnes,
+              type: number,
+              unit: t,
+              required: true,
+              en: Tonnes per year,
+              bg: Тонове годишно,
+            }
+
+  - code: B8
+    para: "40"
+    title_en: Workforce, general characteristics
+    title_bg: Персонал, общи характеристики
+    intro_en: Count employees the same way as in B1 (headcount or full-time equivalents).
+    intro_bg: Броете служителите по същия начин като в B1 (брой хора или еквивалент на пълно работно време).
+    datapoints:
+      - code: B8.by_contract
+        para: "40(a)"
+        type: table
+        source: manual
+        label_en: Employees by type of contract
+        label_bg: Служители по вид договор
+        rows:
+          - { key: permanent, en: Permanent, bg: Безсрочен }
+          - { key: temporary, en: Temporary, bg: Срочен }
+        columns:
+          - { key: count, type: number, required: true, en: Employees, bg: Служители }
+      - code: B8.by_gender
+        para: "40(b)"
+        type: table
+        source: profile
+        prefill: profile.gender
+        label_en: Employees by gender
+        label_bg: Служители по пол
+        rows:
+          - { key: female, en: Female, bg: Жени }
+          - { key: male, en: Male, bg: Мъже }
+          - { key: other, en: Other, bg: Друго }
+          - { key: not_reported, en: Not reported, bg: Не е посочено }
+        columns:
+          - { key: count, type: number, required: true, en: Employees, bg: Служители }
+      - code: B8.by_country
+        para: "40(c)"
+        type: table
+        conditional: true
+        source: manual
+        label_en: Employees by country of the employment contract
+        label_bg: Служители по държава на трудовия договор
+        help_en: Only if you employ people in more than one country.
+        help_bg: Само ако имате служители в повече от една държава.
+        columns:
+          - { key: country, type: text, required: true, en: Country, bg: Държава }
+          - { key: count, type: number, required: true, en: Employees, bg: Служители }
+
+  - code: B9
+    para: "41"
+    title_en: Workforce, health and safety
+    title_bg: Персонал, здраве и безопасност
+    intro_en: An accident is recordable if it causes death or more than three days off work.
+    intro_bg: Една злополука се отчита, ако е довела до смърт или до повече от три дни отсъствие от работа.
+    datapoints:
+      - code: B9.accidents
+        para: "41(a)"
+        type: integer
+        annexII: true
+        source: manual
+        label_en: Number of recordable work-related accidents
+        label_bg: Брой трудови злополуки, които се отчитат
+      - code: B9.hours_worked
+        para: "41(a)"
+        type: number
+        unit: h
+        source: manual
+        label_en: Total hours worked by employees
+        label_bg: Общо отработени часове от служителите
+        help_en: Used to calculate the rate below. If you do not track hours, estimate from normal working hours.
+        help_bg: Използва се за изчисляване на коефициента по-долу. Ако не отчитате часове, изчислете ги от нормалното работно време.
+      - code: B9.accident_rate
+        para: "41(a)"
+        type: number
+        annexII: true
+        source: calc
+        prefill: calc.accident_rate
+        label_en: Rate of recordable work-related accidents
+        label_bg: Коефициент на трудовите злополуки
+        help_en: Accidents divided by hours worked, times 200,000, which is about 100 full-time employees in a year.
+        help_bg: Злополуките, разделени на отработените часове и умножени по 200 000, което е около 100 души на пълно работно време за година.
+      - code: B9.fatalities
+        para: "41(b)"
+        type: integer
+        annexII: true
+        source: manual
+        label_en: Fatalities from work-related accidents and ill health
+        label_bg: Смъртни случаи от трудови злополуки и професионални заболявания
+        help_en: Subject to legal restrictions on collecting this data.
+        help_bg: Доколкото законът позволява събирането на тези данни.
+
+  - code: B10
+    para: "42"
+    title_en: Workforce, remuneration, collective bargaining and training
+    title_bg: Персонал, възнаграждения, колективно договаряне и обучение
+    datapoints:
+      - code: B10.min_wage
+        para: "42(a)"
+        type: yesno
+        source: manual
+        label_en: Are all employees paid at least the applicable minimum wage?
+        label_bg: Всички служители получават ли поне приложимата минимална заплата?
+        help_en: The minimum wage set by law or by a collective agreement, whichever applies.
+        help_bg: Минималната заплата по закон или по колективен трудов договор, която се прилага.
+      - code: B10.gender_pay_gap_pct
+        para: "42(b)"
+        type: percent
+        conditional: true
+        annexII: true
+        source: manual
+        label_en: Gender pay gap
+        label_bg: Разлика в заплащането между жените и мъжете
+        help_en: Only if EU or Bulgarian law already requires you to calculate it.
+        help_bg: Само ако законодателството на ЕС или на България вече ви задължава да я изчислявате.
+      - code: B10.collective_bargaining_pct
+        para: "42(c)"
+        type: percent
+        source: manual
+        label_en: Employees covered by collective bargaining agreements
+        label_bg: Служители, обхванати от колективни трудови договори
+      - code: B10.training_hours
+        para: "42(d)"
+        type: number
+        unit: h
+        source: manual
+        label_en: Average annual training hours per employee
+        label_bg: Средно часове обучение на служител годишно
+
+  - code: B11
+    para: "43"
+    title_en: Convictions and fines for corruption and bribery
+    title_bg: Осъдителни присъди и глоби за корупция и подкуп
+    intro_en: Only if there were any in the reporting year. Otherwise mark both as not applicable.
+    intro_bg: Само ако е имало такива през отчетната година. Иначе отбележете двете като „не се отнася“.
+    datapoints:
+      - code: B11.convictions
+        para: "43"
+        type: integer
+        conditional: true
+        annexII: true
+        source: manual
+        label_en: Number of convictions
+        label_bg: Брой осъдителни присъди
+      - code: B11.fines_eur
+        para: "43"
+        type: number
+        unit: EUR
+        conditional: true
+        annexII: true
+        source: manual
+        label_en: Total amount of fines
+        label_bg: Обща сума на глобите

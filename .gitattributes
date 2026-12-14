@@ -1,0 +1,2 @@
+*.sql text eol=lf
+packages/db/migrations/** text eol=lf

@@ -1,0 +1,47 @@
+# Monthly reminder to update emission factor sources (see packages/factors/UPDATING.md).
+# Opens one issue labelled "factor-update" when a new edition of a source should be out.
+name: Factor updates
+
+on:
+  schedule:
+    - cron: "0 7 1 * *" # 07:00 UTC on the 1st of every month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  due:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: List due sources
+        id: due
+        run: |
+          pnpm --silent factors:due --markdown > due.md
+          if [ -s due.md ]; then echo "found=true" >> "$GITHUB_OUTPUT"; fi
+          cat due.md
+      - name: Open or update the reminder issue
+        if: steps.due.outputs.found == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create factor-update --color 0f7b5a --force
+          {
+            echo "New editions of these emission factor sources should be out. Follow packages/factors/UPDATING.md."
+            echo
+            cat due.md
+          } > body.md
+          existing=$(gh issue list --label factor-update --state open --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body-file body.md
+          else
+            gh issue create --title "Update emission factor sources" --label factor-update --body-file body.md
+          fi

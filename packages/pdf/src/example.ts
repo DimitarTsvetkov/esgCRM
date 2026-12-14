@@ -1,0 +1,255 @@
+import type { PassportSnapshot } from "./snapshot";
+import type { VsmeSnapshot } from "./vsme-snapshot";
+
+/** Example figures for tests and previews only (a small fictional logistics company). */
+export const EXAMPLE_SNAPSHOT_V1: PassportSnapshot = {
+  schema: 1,
+  kind: "esg_passport",
+  company: {
+    legalName: "Примерна Логистика ЕООД",
+    eik: "131468980",
+    naceCode: "49.41",
+    country: "BG",
+    employees: "12",
+    revenueEur: "850000",
+  },
+  period: { from: "2025-01-01", to: "2025-12-31" },
+  calculation: {
+    runId: "00000000-0000-4000-8000-000000000001",
+    engineVersion: "calc-v1",
+    calculatedAt: "2026-12-12T21:10:00.000Z",
+    factorSets: [
+      { id: "bg-nid-2026-v1", version: 1, name: "Bulgaria NID 2026", source: "BG_NID", year: 2024 },
+      { id: "eea-grid-2025-v1", version: 1, name: "EEA grid 2025", source: "EEA", year: 2025 },
+    ],
+  },
+  totals: {
+    scope1Kg: "18170.000",
+    scope2LocationKg: "1950.000",
+    scope2MarketKg: "3712.000",
+    scope3Kg: "13080.000",
+    totalKg: "33200.000",
+  },
+  previous: { year: 2024, totalKg: "36400.000" },
+  intensity: { perEmployeeKg: "2766.667", perMillionEurKg: "39058.824" },
+  electricityKwh: "10000.000",
+  topCategories: [
+    {
+      code: "fuel.diesel",
+      nameBg: "Дизелово гориво",
+      nameEn: "Diesel fuel",
+      scope: 1,
+      kg: "16900.000",
+    },
+    {
+      code: "freight.road",
+      nameBg: "Транспорт и куриерски услуги",
+      nameEn: "Road freight and courier",
+      scope: 3,
+      kg: "6200.000",
+    },
+    { code: "rent.premises", nameBg: "Наем", nameEn: "Rent", scope: 3, kg: "2900.000" },
+    {
+      code: "electricity.grid",
+      nameBg: "Електроенергия",
+      nameEn: "Electricity",
+      scope: 2,
+      kg: "1950.000",
+    },
+    { code: null, nameBg: "Други", nameEn: "Other", scope: null, kg: "5250.000" },
+  ],
+  quality: { activityKg: "20120.000", spendKg: "13080.000" },
+  completeness: { counted: 412, notCounted: 3, notCountedEur: "180.00" },
+  issue: {
+    verifyCode: "7K3M-Q9TX-4HDE",
+    version: 1,
+    issuedAt: "2026-12-13T08:00:00.000Z",
+    validUntil: "2027-12-13",
+  },
+};
+
+/** The same company with the schema 2 additions: ESG score and E/S/G highlights. */
+export const EXAMPLE_SNAPSHOT: PassportSnapshot = {
+  ...EXAMPLE_SNAPSHOT_V1,
+  schema: 2,
+  score: {
+    methodologyVersion: "score-v1",
+    total: 62,
+    band: "C",
+    pillars: { E: 58, S: 71, G: 55 },
+    completenessPercent: 86,
+    preliminary: false,
+  },
+  esg: {
+    environment: [
+      { key: "energyMwh", value: "128.4", format: "mwh" },
+      { key: "renewableShare", value: "7.8", format: "percent" },
+      { key: "waterM3", value: "310", format: "m3" },
+      { key: "wasteT", value: "4.2", format: "t" },
+      { key: "wasteDiverted", value: "64", format: "percent" },
+    ],
+    social: [
+      { key: "employees", value: "12", format: "number" },
+      { key: "womenShare", value: "33.3", format: "percent" },
+      { key: "accidents", value: "0", format: "number" },
+      { key: "trainingHours", value: "14", format: "h" },
+      { key: "minimumWage", value: "yes", format: "yesno" },
+    ],
+    governance: [
+      { key: "convictions", value: "0", format: "number" },
+      { key: "policies", value: "3", format: "number" },
+    ],
+    policies: [
+      { topic: "climate", public: true },
+      { topic: "workforce", public: false },
+      { topic: "conduct", public: true },
+    ],
+    certifications: [{ name: "ISO 14001:2015", issuer: "Bureau Example", date: "2025-03" }],
+  },
+  plan: {
+    targets: [
+      { scope: "s12", baseYear: 2024, baseKg: "20120", targetYear: 2030, reductionPct: "25.2" },
+    ],
+    done: [
+      { libraryKey: "led_retrofit", title: "LED", completedAt: "2025-09-30", estKg: "195" },
+      {
+        libraryKey: null,
+        title: "Нови гуми с нисък разход",
+        completedAt: "2025-05-12",
+        estKg: null,
+      },
+    ],
+    inProgress: 2,
+  },
+};
+
+const empty = (code: string) => ({ code, state: "empty" as const, value: null, reason: null });
+const done = (code: string, value: VsmeSnapshot["datapoints"][number]["value"]) => ({
+  code,
+  state: "complete" as const,
+  value,
+  reason: null,
+});
+
+/** A complete Basic Module report for the same fictional company (tests and previews). */
+export const EXAMPLE_VSME_SNAPSHOT: VsmeSnapshot = {
+  schema: 1,
+  kind: "vsme_basic",
+  catalogue: { id: "vs-2026", version: 1 },
+  company: {
+    legalName: "Примерна Логистика ЕООД",
+    eik: "131468980",
+    naceCode: "49.41",
+    country: "BG",
+  },
+  period: { from: "2025-01-01", to: "2025-12-31" },
+  small: false,
+  datapoints: [
+    done("B1.option", "basic"),
+    done("B1.basis", "individual"),
+    {
+      code: "B1.subsidiaries",
+      state: "not_applicable",
+      value: null,
+      reason: "Няма дъщерни дружества",
+    },
+    done("B1.legal_form", "eood"),
+    done("B1.nace", "49.41"),
+    done("B1.balance_sheet_eur", "420000"),
+    done("B1.turnover_eur", "850000"),
+    done("B1.employees_basis", "headcount"),
+    done("B1.employees", "12"),
+    done("B1.country", "България"),
+    done("B1.significant_assets", "Склад в Пловдив"),
+    done("B1.sites", [{ name: "Склад Пловдив", address: "ул. Примерна 1, Пловдив" }]),
+    done("B1.certifications", [
+      { name: "ISO 14001:2015", issuer: "Bureau Example", date: "2025-03" },
+    ]),
+    done("B2.topics", [
+      { _row: "climate", practice: true, policy: true, public: true, note: "Подмяна на камионите" },
+      { _row: "pollution" },
+      { _row: "water" },
+      { _row: "biodiversity" },
+      { _row: "circular", practice: true },
+      { _row: "workforce", practice: true, policy: true },
+      { _row: "communities" },
+      { _row: "consumers" },
+      { _row: "conduct", policy: true, public: true },
+    ]),
+    done("B3.energy", [
+      { _row: "electricity", renewable_mwh: "0", nonrenewable_mwh: "10", total_mwh: "10" },
+      { _row: "fuels", renewable_mwh: "10", nonrenewable_mwh: "108.4", total_mwh: "118.4" },
+    ]),
+    done("B3.scope1_t", "18.17"),
+    done("B3.scope2_location_t", "1.95"),
+    done("B4.pollutants", [{ pollutant: "NOx", medium: "air", amount: "0.4", unit: "t" }]),
+    empty("B4.public_link"),
+    {
+      code: "B5.sites",
+      state: "not_applicable",
+      value: null,
+      reason: "Няма обекти в чувствителни зони",
+    },
+    done("B6.withdrawal_m3", "310"),
+    done("B6.consumption_m3", "40"),
+    {
+      code: "B6.consumption_stress_m3",
+      state: "omitted",
+      value: null,
+      reason: "Няма данни по райони",
+    },
+    done("B7.circular", "yes"),
+    done("B7.circular_how", "Палетите се ремонтират и използват повторно."),
+    done("B7.waste_hazardous_t", "0.3"),
+    done("B7.waste_nonhazardous_t", "3.9"),
+    done("B7.waste_diverted_pct", "64"),
+    empty("B7.material_flows"),
+    done("B8.by_contract", [
+      { _row: "permanent", count: "11" },
+      { _row: "temporary", count: "1" },
+    ]),
+    done("B8.by_gender", [
+      { _row: "female", count: "4" },
+      { _row: "male", count: "8" },
+      { _row: "other", count: "0" },
+      { _row: "not_reported", count: "0" },
+    ]),
+    empty("B8.by_country"),
+    done("B9.accidents", "0"),
+    done("B9.hours_worked", "21000"),
+    done("B9.accident_rate", "0"),
+    done("B9.fatalities", "0"),
+    done("B10.min_wage", "yes"),
+    { code: "B10.gender_pay_gap_pct", state: "not_applicable", value: null, reason: "Под прага" },
+    done("B10.collective_bargaining_pct", "0"),
+    done("B10.training_hours", "14"),
+    done("B11.convictions", "0"),
+    done("B11.fines_eur", "0"),
+  ],
+  sections: [
+    { code: "B1", done: 10, required: 10 },
+    { code: "B2", done: 1, required: 1 },
+    { code: "B3", done: 3, required: 3 },
+    { code: "B4", done: 1, required: 1 },
+    { code: "B5", done: 1, required: 1 },
+    { code: "B6", done: 3, required: 3 },
+    { code: "B7", done: 5, required: 5 },
+    { code: "B8", done: 2, required: 2 },
+    { code: "B9", done: 4, required: 4 },
+    { code: "B10", done: 3, required: 3 },
+    { code: "B11", done: 0, required: 0 },
+  ],
+  footprint: {
+    runId: "00000000-0000-4000-8000-000000000001",
+    engineVersion: "calc-v1",
+    calculatedAt: "2026-12-12T21:10:00.000Z",
+    factorSets: EXAMPLE_SNAPSHOT_V1.calculation.factorSets,
+  },
+  totals: EXAMPLE_SNAPSHOT_V1.totals,
+  issue: {
+    verifyCode: "9Q2D-HT4M-7KXA",
+    version: 1,
+    issuedAt: "2026-12-13T08:00:00.000Z",
+    validUntil: "2027-12-13",
+  },
+};

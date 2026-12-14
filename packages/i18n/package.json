@@ -1,0 +1,23 @@
+{
+  "name": "@esg/i18n",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Messages, formatters and the BG/EN glossary",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./messages/*": "./messages/*",
+    "./glossary.yaml": "./glossary.yaml"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "i18n:check": "tsx scripts/check.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15",
+    "yaml": "^2.9.1"
+  }
+}

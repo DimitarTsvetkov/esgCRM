@@ -1,0 +1,7 @@
+Date,Description,Counterparty,Amount,Currency,Balance
+2026-04-01,"Office rent April",Example Properties Ltd,"-1,500.00",EUR,"10,000.00"
+2026-04-03,Client payment INV-2026-014,Sample Client GmbH,"2,340.10",EUR,"12,340.10"
+2026-04-07,Cloud hosting,Example Cloud Inc,-89.99,USD,"12,250.11"
+2026-04-09,Courier,Бърза Доставка ООД,-48.90,BGN,"12,201.21"
+2026-04-31,Broken date,Nobody,-1.00,EUR,"12,200.21"
+2026-04-12,Missing amount,Nobody,,EUR,"12,200.21"

@@ -1,0 +1,149 @@
+/*
+ * ESG CRM design tokens (docs/plan/05-design-system-dashboards.md §2).
+ * The only place in the codebase with raw colour values. Components use the Tailwind names
+ * mapped in @theme below (bg-surface-1, text-secondary, bg-brand-600, ...).
+ * Contrast for every text/background pair is checked by src/tokens.test.ts.
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+
+  /* Brand: actions and navigation only, never data series. */
+  --brand-600: #0f7b5a;
+  --brand-700: #0b6247;
+  --brand-50: #e9f7f1;
+  --on-brand: #ffffff;
+
+  /* Surfaces and text */
+  --surface-0: #f7f8f7;
+  --surface-1: #ffffff;
+  --surface-2: #eff1f0;
+  --text-primary: #191919;
+  --text-secondary: #5f6361;
+  --border: #e5e7e6;
+  --border-strong: #858b88;
+  --focus-ring: #0f7b5a;
+
+  /* Destructive actions (remove, revoke) */
+  --danger-600: #b42318;
+  --danger-50: #fef3f2;
+
+  /* Status: reserved for status, always shown with an icon and a label. */
+  --status-good: #0aac23;
+  --status-warning: #fbb315;
+  --status-serious: #f18a59;
+  --status-critical: #dc3c3d;
+  --status-good-text: #08701a;
+  --status-warning-text: #7a5200;
+  --status-serious-text: #9a3c12;
+  --status-critical-text: #b42318;
+
+  /* Data palette, fixed order. Scope 1 = 1 (blue), Scope 2 = 2 (orange), Scope 3 = 3 (aqua). */
+  --data-1: #257de0;
+  --data-2: #f47230;
+  --data-3: #00b894;
+  --data-4: #f2a600;
+  --data-5: #ee7fac;
+  --data-6: #008a17;
+  --data-7: #6a4ce2;
+  --data-8: #ec4647;
+
+  /* Chart chrome: hairline grid. Data quality is an ordinal blue ramp (validated, --ordinal):
+     measured activity is the stronger step, spend estimates the lighter one. */
+  --chart-grid: #e7e7e7;
+  --quality-activity: #1b64be;
+  --quality-spend: #84b9f3;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --brand-600: #2bb487;
+  --brand-700: #46c79b;
+  --brand-50: #0e2a21;
+  --on-brand: #0f1211;
+
+  --surface-0: #0f1211;
+  --surface-1: #191919;
+  --surface-2: #222624;
+  --text-primary: #efefef;
+  --text-secondary: #a3a3a3;
+  --border: #2a2e2c;
+  --border-strong: #6b726f;
+  --focus-ring: #2bb487;
+
+  --danger-600: #f97066;
+  --danger-50: #2d1513;
+
+  --status-good-text: #4ade6b;
+  --status-warning-text: #fbc94a;
+  --status-serious-text: #f5a37d;
+  --status-critical-text: #f47a7a;
+
+  --data-1: #338ced;
+  --data-2: #e76624;
+  --data-3: #00a888;
+  --data-4: #d28e05;
+  --data-5: #e24d8b;
+  --data-6: #0aac23;
+  --data-7: #9887ef;
+  --data-8: #eb6263;
+
+  --chart-grid: #303030;
+  --quality-activity: #6aabf1;
+  --quality-spend: #1b64be;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", "Inter", "Segoe UI", system-ui, sans-serif;
+
+  --color-brand-50: var(--brand-50);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-on-brand: var(--on-brand);
+  --color-surface-0: var(--surface-0);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-focus: var(--focus-ring);
+  --color-danger-50: var(--danger-50);
+  --color-danger-600: var(--danger-600);
+  --color-status-good: var(--status-good);
+  --color-status-warning: var(--status-warning);
+  --color-status-serious: var(--status-serious);
+  --color-status-critical: var(--status-critical);
+  --color-status-good-text: var(--status-good-text);
+  --color-status-warning-text: var(--status-warning-text);
+  --color-status-serious-text: var(--status-serious-text);
+  --color-status-critical-text: var(--status-critical-text);
+  --color-data-1: var(--data-1);
+  --color-data-2: var(--data-2);
+  --color-data-3: var(--data-3);
+  --color-data-4: var(--data-4);
+  --color-data-5: var(--data-5);
+  --color-data-6: var(--data-6);
+  --color-data-7: var(--data-7);
+  --color-data-8: var(--data-8);
+
+  --radius-card: 12px;
+  --radius-input: 8px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background: var(--surface-0);
+    color: var(--text-primary);
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}

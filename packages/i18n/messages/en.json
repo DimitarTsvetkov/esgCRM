@@ -1,0 +1,2531 @@
+{
+  "common": {
+    "appName": "ESG CRM",
+    "language": "Language",
+    "languages": {
+      "bg": "Български",
+      "en": "English"
+    },
+    "signOut": "Sign out",
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyLink": "Copy link",
+    "link": "Link"
+  },
+  "roles": {
+    "owner": "Owner",
+    "admin": "Admin",
+    "approver": "Approver",
+    "operator": "Operator",
+    "contributor": "Contributor",
+    "viewer": "Viewer"
+  },
+  "sections": {
+    "bank_files": "Bank statements",
+    "categories": "Categories",
+    "quantities": "Quantities",
+    "footprint": "Carbon footprint",
+    "questionnaire": "Questionnaire",
+    "action_plan": "Action plan"
+  },
+  "auth": {
+    "title": "Sign in to ESG CRM",
+    "subtitle": "Use your email and password, an email link, or Google.",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "signUpTitle": "Create your account",
+    "signUpSubtitle": "It's free. You can invite your colleagues afterwards.",
+    "haveAccount": "Already have an account?",
+    "noAccount": "No account yet?",
+    "magicLink": "Email me a sign-in link",
+    "magicLinkSent": "We sent a sign-in link to {email}. Open your email to continue.",
+    "checkEmail": "We sent a confirmation email to {email}. Open it to activate your account.",
+    "or": "or",
+    "google": "Continue with Google",
+    "passwordHint": "At least 8 characters."
+  },
+  "onboarding": {
+    "title": "Create your organisation",
+    "subtitle": "This is the company you'll produce an ESG report for. You can add more later.",
+    "legalName": "Company name",
+    "legalNameHint": "As registered in the Commercial Register, e.g. Example Ltd.",
+    "type": "Organisation type",
+    "types": {
+      "sme": "Small or medium-sized company",
+      "partner": "Accounting firm",
+      "bank": "Bank or leasing company",
+      "buyer": "Corporate buyer"
+    },
+    "submit": "Create organisation"
+  },
+  "app": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "crm": "Companies",
+      "tasks": "Tasks",
+      "requests": "Requests",
+      "team": "Team",
+      "setup": "Company profile",
+      "imports": "Bank statements",
+      "transactions": "Transactions",
+      "review": "Review categories",
+      "footprint": "Footprint",
+      "quantities": "Quantities",
+      "questionnaire": "ESG questionnaire",
+      "score": "ESG score",
+      "reports": "Reports",
+      "inbox": "Requests",
+      "billing": "Billing",
+      "plan": "Action plan",
+      "notifications": "Notifications",
+      "feedback": "Feedback"
+    },
+    "switchOrganization": "Switch organisation",
+    "newOrganization": "New organisation",
+    "shell": {
+      "skipToContent": "Skip to content",
+      "navigation": "Main navigation",
+      "collapseSidebar": "Collapse menu",
+      "expandSidebar": "Expand menu",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "theme": {
+      "label": "Theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "Same as device"
+    },
+    "planBanner": {
+      "trialEnding": "Your trial ends in {days, plural, one {# day} other {# days}}. Choose a plan to keep uploading data and issuing passports.",
+      "trialEnded": "Your trial has ended. Your data stays visible, but new uploads, calculations and passports need a plan.",
+      "pastDue": "The last payment didn't go through. Update your card so the plan doesn't stop.",
+      "inactive": "Your plan isn't active. Your data stays visible, but new data and passports need a plan.",
+      "action": "Go to billing"
+    },
+    "partnersOff": "Workspaces for banks, buyers and accounting partners are not open yet. You can create a workspace for your company with the + button.",
+    "staffConsole": "Support console",
+    "supportBanner": {
+      "consent": "You are viewing “{organization}” as support, read-only, until {time}. You can't change any data.",
+      "breakGlass": "Emergency access to “{organization}” until {time}, read-only. The owners have been notified.",
+      "end": "End access"
+    },
+    "suspendedBanner": "This company's account is suspended. You can view and download your data but not change it. Please contact support."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {name}!",
+    "welcomeNoName": "Welcome!",
+    "yourRole": "Your role in {organization}: {role}.",
+    "empty": {
+      "title": "No data yet",
+      "description": "Upload a bank statement to get started. Your emissions appear here once the year is calculated.",
+      "action": "Upload a statement"
+    },
+    "profile": {
+      "title": "Company profile",
+      "complete": "{percent}% complete",
+      "continue": "Continue setup",
+      "edit": "Edit profile",
+      "done": "Your company profile is complete."
+    },
+    "review": {
+      "title": "Categories to check",
+      "text": "{count, plural, one {# payment needs} other {# payments need}} your review.",
+      "action": "Review now"
+    },
+    "noRun": {
+      "title": "Calculate your footprint to see the charts",
+      "description": "Your payments are in. Calculate the year once and the dashboard fills with your emissions by scope, month and category.",
+      "action": "Go to Footprint"
+    },
+    "footprintTitle": "Footprint {year}",
+    "calculatedOn": "From the calculation of {date}.",
+    "year": "Year",
+    "show": "Show",
+    "kpi": {
+      "total": "Total emissions",
+      "scope1": "Scope 1 (direct)",
+      "scope2": "Scope 2 (location-based)",
+      "scope3": "Scope 3 (value chain)",
+      "delta": "{change} vs {year}",
+      "noPrevious": "No calculation for {year} to compare with",
+      "perEmployee": "{value} per employee",
+      "perRevenue": "{value} per €1 million of revenue",
+      "marketBased": "Market-based: {value}",
+      "score": "ESG score",
+      "completeness": "Data completeness"
+    },
+    "charts": {
+      "showTable": "Show as table",
+      "showChart": "Show as chart",
+      "download": "Download CSV",
+      "methodology": "Method",
+      "scope": "Scope {scope}",
+      "total": "Total",
+      "share": "Share",
+      "emissions": "Emissions",
+      "other": "Other ({count} categories)",
+      "donut": {
+        "title": "Emissions by scope",
+        "description": "How the total splits between Scope 1, Scope 2 and Scope 3.",
+        "methodology": "The total adds Scope 1, Scope 2 location-based and Scope 3. Scope 2 market-based is shown apart and never added.",
+        "file": "emissions-by-scope-{year}"
+      },
+      "monthly": {
+        "title": "Emissions by month",
+        "description": "Emissions each month, stacked by scope.",
+        "methodology": "Payments count in the month they were booked; quantities in the month their period starts.",
+        "month": "Month",
+        "file": "emissions-by-month-{year}"
+      },
+      "top": {
+        "title": "Largest categories",
+        "description": "Where most of your emissions come from, coloured by scope.",
+        "methodology": "The nine largest categories are shown by name; the rest are grouped as Other.",
+        "category": "Category",
+        "file": "largest-categories-{year}"
+      },
+      "quality": {
+        "title": "How the emissions were measured",
+        "description": "Share of emissions from measured quantities versus estimates from spend.",
+        "methodology": "Measured quantities (litres, kWh) use an emission factor per unit and are more accurate. Spend estimates use EXIOBASE factors per euro.",
+        "method": "Method",
+        "activity": "Measured quantities",
+        "spend": "Estimated from spend",
+        "file": "measurement-method-{year}"
+      },
+      "empty": "Nothing to show for this year yet.",
+      "scopeColumn": "Scope",
+      "table": "Table"
+    },
+    "completeness": {
+      "title": "Data completeness",
+      "counted": "{counted, plural, one {# line} other {# lines}} of {total} counted in the total.",
+      "notCounted": "{count, plural, one {# line ({amount}) is not counted yet} other {# lines ({amount}) are not counted yet}}.",
+      "allCounted": "Every payment and quantity of this year is counted.",
+      "action": "See what is missing"
+    },
+    "scoreLink": "See your ESG score"
+  },
+  "team": {
+    "title": "Team",
+    "subtitle": "People with access to {organization} and their roles.",
+    "members": "Members",
+    "role": "Role",
+    "you": "you",
+    "noName": "No name",
+    "remove": "Remove",
+    "changeRole": "Change role",
+    "invite": {
+      "title": "Invite a colleague",
+      "email": "Colleague's email",
+      "role": "Role",
+      "submit": "Create invitation",
+      "created": "Invitation created and emailed to {email}. You can also send this link yourself. It works for 14 days and only once.",
+      "notEmailed": "Invitation created. Email sending isn't set up yet, so send this link to {email} yourself. It works for 14 days and only once."
+    },
+    "pending": {
+      "title": "Pending invitations",
+      "none": "No pending invitations.",
+      "expires": "Expires on {date}",
+      "revoke": "Revoke"
+    },
+    "roleHelp": {
+      "owner": "Full access, including managing owners.",
+      "admin": "Manages data, the team and access for other companies.",
+      "approver": "An employee who does the data work in every section and approves and issues reports. Cannot manage the team or billing.",
+      "operator": "An employee who does the day-to-day data work in every section. Can send a report for approval but cannot approve or issue it. Cannot manage the team or billing.",
+      "contributor": "Enters and uploads data only in the sections you assign.",
+      "viewer": "View only."
+    },
+    "sections": {
+      "title": "Sections they work in",
+      "legend": "Sections for {name}",
+      "save": "Save sections",
+      "saved": "Saved.",
+      "none": "No sections assigned."
+    },
+    "audit": {
+      "title": "Change log",
+      "subtitle": "Who changed roles, invitations, sections and access for other companies. Entries cannot be changed or deleted.",
+      "when": "When",
+      "who": "Who",
+      "what": "What",
+      "system": "System",
+      "none": "No entries yet.",
+      "actions": {
+        "member_added": "Added {email} as {role}",
+        "member_joined": "{email} joined as {role}",
+        "member_role_changed": "Changed the role of {email} from {from} to {to}",
+        "member_status_changed": "Changed the status of {email}",
+        "member_removed": "Removed {email}",
+        "invitation_created": "Invited {email} as {role}",
+        "invitation_revoked": "Revoked the invitation for {email}",
+        "section_assigned": "{email} was given the section “{section}”",
+        "section_unassigned": "{email} no longer has the section “{section}”",
+        "grant_created": "{grantor} gave access to {grantee}",
+        "grant_revoked": "Access revoked: {grantor} to {grantee}",
+        "grant_changed": "Access changed: {grantor} to {grantee}",
+        "grant_deleted": "Access deleted: {grantor} to {grantee}",
+        "org_approval_changed": "{to, select, true {Switched on report approval by a second person} other {Switched off report approval by a second person}}",
+        "support_requested": "Support asked for access: {reason}",
+        "support_granted": "Allowed support access for {minutes} minutes",
+        "support_declined": "Declined support access",
+        "support_ended": "Support access ended",
+        "support_break_glass": "Emergency access opened: {reason}",
+        "org_suspended": "Company account suspended: {reason}",
+        "org_restored": "Company account restored"
+      },
+      "staffActor": "ESG CRM support"
+    },
+    "approval": {
+      "title": "Report approval",
+      "intro": "When this is on, the passport and the VSME report are issued only after a second person (an owner, admin or approver) checks and approves them. An approval covers only the data that was checked: if anything changes, a new approval is needed.",
+      "label": "Require approval by a second person before issuing",
+      "save": "Save",
+      "saved": "Setting saved.",
+      "error": "The setting was not saved. Only owners and admins can change it.",
+      "on": "On: reports are issued after a second person approves them.",
+      "off": "Off: owners, admins and approvers issue reports directly."
+    },
+    "support": {
+      "title": "Support access",
+      "intro": "The ESG CRM team can't see your data. If we help you with a problem, we ask for access and give a reason. You decide whether and for how long (up to 60 minutes). Access is read-only and recorded in the change log.",
+      "outcome": {
+        "allowed": "Access allowed.",
+        "declined": "Request declined.",
+        "ended": "Access ended."
+      },
+      "error": "That didn't work. The request may already be decided or expired.",
+      "none": "No access requests.",
+      "state": {
+        "requested": "Waiting for you",
+        "active": "Active",
+        "declined": "Declined",
+        "ended": "Ended"
+      },
+      "breakGlass": "Emergency access by {name}",
+      "asked": "{name} from support asks for access",
+      "reason": "Reason: {reason}",
+      "until": "Active until {time}.",
+      "duration": "For how long",
+      "minutes": "{count} minutes",
+      "allow": "Allow",
+      "decline": "Decline",
+      "end": "End access"
+    }
+  },
+  "invite": {
+    "title": "Invitation to {organization}",
+    "description": "You've been invited as {role} using {email}.",
+    "accept": "Accept invitation",
+    "signInToAccept": "Sign in or create an account with {email} to accept.",
+    "status": {
+      "accepted": "This invitation has already been accepted.",
+      "revoked": "This invitation was revoked. Ask for a new one.",
+      "expired": "This invitation has expired. Ask for a new one.",
+      "notFound": "Invitation not found. Check the link."
+    }
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "required": "This field is required.",
+    "invalidEmail": "Enter a valid email address.",
+    "auth": {
+      "invalidCredentials": "Wrong email or password.",
+      "userExists": "An account with this email already exists. Sign in instead.",
+      "weakPassword": "That password is too weak. Use at least 8 characters.",
+      "rateLimited": "Too many attempts. Wait a moment and try again.",
+      "emailNotConfirmed": "Please confirm your email first, using the link we sent.",
+      "providerDisabled": "Google sign-in isn't switched on yet.",
+      "callbackFailed": "Sign-in didn't complete. Please try again."
+    },
+    "team": {
+      "notAllowed": "You don't have permission to do that.",
+      "alreadyMember": "This person is already a member of the organisation.",
+      "ownerNotInvitable": "You can't invite an owner. Invite an admin instead.",
+      "lastOwner": "The organisation must keep at least one owner.",
+      "memberLimit": "Your plan doesn't allow more people. Choose a bigger plan or withdraw an invitation."
+    },
+    "invite": {
+      "notFound": "Invitation not found or revoked.",
+      "expired": "This invitation has expired. Ask for a new one.",
+      "alreadyUsed": "This invitation has already been used.",
+      "emailMismatch": "This invitation is for a different email. Sign in with the email it was sent to."
+    },
+    "planRequired": "This needs an active plan or trial. See the Billing page.",
+    "crm": {
+      "duplicateEik": "A company with this ЕИК is already in your list.",
+      "eikFormat": "An ЕИК has 9 or 13 digits.",
+      "eikChecksum": "This ЕИК is not valid. Check the digits.",
+      "naceInvalid": "Choose a code from the list.",
+      "websiteInvalid": "Enter a web address, e.g. firma.bg.",
+      "phoneInvalid": "Enter a phone number, e.g. +359 88 123 4567.",
+      "dateInvalid": "Enter a valid date.",
+      "tooLong": "This is too long."
+    },
+    "requests": {
+      "notFound": "Request not found.",
+      "claimed": "This request is already in another company's inbox.",
+      "closed": "This request is closed.",
+      "eikMismatch": "The company's ЕИК does not match the ЕИК in the request.",
+      "reportNotShareable": "Choose a valid ESG Passport of the company.",
+      "reasonRequired": "Write a reason.",
+      "changed": "The request has changed in the meantime. Reload the page.",
+      "dueInPast": "The due date can't be in the past."
+    },
+    "share": {
+      "planRequired": "Sharing by link is part of the Growth plan.",
+      "labelRequired": "Write who the link is for.",
+      "expiryInvalid": "Choose a date in the future."
+    },
+    "plan": {
+      "targetExists": "There is already an active target for these emissions. Retire it first.",
+      "baseRunRequired": "Choose a base year that has a calculated footprint.",
+      "baseEmpty": "The base year has no emissions in this scope, so a reduction can't be measured.",
+      "changed": "This was changed in the meantime. Reload the page.",
+      "ownerNotMember": "The owner must be a member of the company.",
+      "invalid": {
+        "scope": "Choose the emissions covered.",
+        "baseYear": "Choose a base year.",
+        "targetYear": "Enter a valid target year.",
+        "years": "The target year must be after the base year and at most 30 years later.",
+        "reductionPct": "Enter a reduction above 0 and up to 100%.",
+        "note": "The note is too long.",
+        "title": "Enter a title of up to 200 characters.",
+        "description": "The description is too long.",
+        "estKg": "Enter a number, for example 1200.",
+        "costBand": "Choose a cost.",
+        "ownerUserId": "Choose an owner.",
+        "dueDate": "Enter a valid date.",
+        "status": "Choose a status."
+      }
+    },
+    "legal": {
+      "acceptRequired": "Tick the box to accept the terms."
+    },
+    "feedback": {
+      "tooShort": "Please write at least a few words."
+    }
+  },
+  "setup": {
+    "title": "Company profile",
+    "stepOf": "Step {current} of {total}",
+    "steps": {
+      "company": "Company",
+      "operations": "Operations",
+      "people": "People",
+      "data": "Data source",
+      "goal": "Goal"
+    },
+    "intro": {
+      "company": "The basics for your ESG report. You can change everything later.",
+      "operations": "Where you work and what you drive. This tells us which energy and fuel data to expect.",
+      "people": "Your workforce at the end of the reporting year.",
+      "data": "How do you want to bring in your data first?",
+      "goal": "Why are you here? We use this to suggest which report to prepare first."
+    },
+    "saveAndContinue": "Save and continue",
+    "finish": "Finish",
+    "back": "Back",
+    "skip": "Skip for now",
+    "saved": "Saved.",
+    "readOnly": "Only owners and administrators can change the company profile.",
+    "company": {
+      "legalName": "Legal name",
+      "eik": "ЕИК (Unified Identification Code)",
+      "eikHint": "9 digits for a company, 13 for a branch.",
+      "eikInvalid": "This ЕИК is not valid. Check the digits.",
+      "nace": "Main economic activity (NACE code)",
+      "naceHint": "Type a code or words, for example 49.41 or freight.",
+      "naceInvalid": "Choose an activity from the list.",
+      "naceEnglishOnly": "Activity names are shown in English until the official Bulgarian names are added.",
+      "sizeBand": "Company size",
+      "sizeBandHint": "EU definition: staff and annual turnover.",
+      "suggested": "Suggested: {band}",
+      "sizeBands": {
+        "micro": "Micro (under 10 staff)",
+        "small": "Small (under 50 staff)",
+        "medium": "Medium (under 250 staff)",
+        "large": "Large (250 staff or more)"
+      },
+      "reportingYear": "Reporting year",
+      "revenue": "Annual turnover (EUR)",
+      "revenueHint": "Optional. Used for size and intensity figures.",
+      "currency": "Currency",
+      "currencyValue": "Euro (EUR)",
+      "notSet": "Not set"
+    },
+    "operations": {
+      "sites": "Sites",
+      "sitesHint": "Offices, warehouses, plants or shops you use.",
+      "siteName": "Site name",
+      "siteType": "Type",
+      "siteCity": "Town or city",
+      "heating": "Heating",
+      "addSite": "Add a site",
+      "removeSite": "Remove site {number}",
+      "siteNumber": "Site {number}",
+      "siteTypes": {
+        "office": "Office",
+        "warehouse": "Warehouse",
+        "plant": "Plant",
+        "shop": "Shop",
+        "other": "Other"
+      },
+      "heatingTypes": {
+        "unknown": "I don't know",
+        "none": "No heating",
+        "natural_gas": "Natural gas",
+        "district_heating": "District heating",
+        "electric": "Electric heaters",
+        "heat_pump": "Heat pump",
+        "heating_oil": "Heating oil",
+        "lpg": "LPG (propane-butane)",
+        "wood": "Wood or pellets",
+        "coal": "Coal",
+        "other": "Other"
+      },
+      "vehicles": "Vehicles",
+      "vehiclesHint": "Own or leased vehicles. Group them by kind and fuel.",
+      "vehicleKind": "Kind",
+      "fuel": "Fuel",
+      "count": "Number",
+      "addVehicle": "Add vehicles",
+      "removeVehicle": "Remove vehicle group {number}",
+      "vehicleNumber": "Vehicle group {number}",
+      "noVehicles": "No vehicles",
+      "noSites": "No sites added yet.",
+      "vehicleKinds": {
+        "car": "Cars",
+        "van": "Vans",
+        "truck": "Trucks",
+        "other": "Other"
+      },
+      "fuels": {
+        "diesel": "Diesel",
+        "petrol": "Petrol",
+        "lpg": "LPG",
+        "cng": "CNG (methane)",
+        "ev": "Electric",
+        "hybrid": "Hybrid",
+        "other": "Other"
+      }
+    },
+    "people": {
+      "headcount": "Number of employees",
+      "headcountHint": "People on payroll at the end of the year.",
+      "fte": "Full-time equivalents (FTE)",
+      "fteHint": "Optional. For example, two half-time staff are 1 FTE.",
+      "genderTitle": "By gender (optional)",
+      "women": "Women",
+      "men": "Men",
+      "genderTooMany": "Women and men together cannot be more than the number of employees."
+    },
+    "data": {
+      "options": {
+        "bank_upload": {
+          "title": "Upload a bank statement",
+          "description": "CSV or Excel export from your bank. Fastest way to a first estimate."
+        },
+        "open_banking": {
+          "title": "Connect your bank",
+          "description": "Automatic import. Coming later."
+        },
+        "accounting_export": {
+          "title": "Import from accounting software",
+          "description": "An export from your accounting system."
+        },
+        "manual": {
+          "title": "Enter data manually",
+          "description": "Type in bills and fuel quantities yourself."
+        }
+      }
+    },
+    "goal": {
+      "options": {
+        "bank_asked": "My bank or leasing company asked for ESG data",
+        "customer_asked": "A customer asked for ESG or carbon data",
+        "tender": "I need it for a tender",
+        "own_initiative": "My own initiative"
+      }
+    }
+  },
+  "imports": {
+    "title": "Bank statements",
+    "description": "Upload statements from your bank. We read the payments so we can work out your carbon footprint.",
+    "upload": {
+      "title": "Upload a statement",
+      "file": "Statement file",
+      "fileHint": "CSV, Excel (.xlsx) or ISO 20022 XML (camt.053), up to 20 MB. Ask your online banking for an export of all payments for the period.",
+      "read": "Read file",
+      "readOnly": "Only owners, admins and contributors can upload statements.",
+      "privacy": "Statements contain payment details. Only members of your company can see them."
+    },
+    "problems": {
+      "empty": "The file is empty.",
+      "too_large": "The file is larger than 20 MB. Export a shorter period.",
+      "old_excel": "This is an old Excel file (.xls). Open it in Excel and save it as .xlsx or CSV.",
+      "unsupported": "We can't read this file type. Use CSV, Excel (.xlsx) or camt.053 XML.",
+      "unreadable": "We couldn't read this file. Check that it opens in Excel or a text editor.",
+      "noRows": "No payments were found with these settings. Check the columns below."
+    },
+    "mapper": {
+      "title": "Check the columns",
+      "intro": "We guessed which column is which. Check the preview and correct anything that's wrong.",
+      "savedTemplate": "We recognised this layout from an earlier import and used your saved settings.",
+      "headerRow": "Row with the column names",
+      "headerRowOption": "Row {number}: {text}",
+      "date": "Booking date",
+      "dateFormat": "Date format",
+      "amountMode": "How amounts are shown",
+      "amountModes": {
+        "signed": "One amount column, minus means money out",
+        "split": "Separate debit and credit columns",
+        "indicator": "Amount plus a debit/credit column (Д/К)"
+      },
+      "amount": "Amount",
+      "debit": "Debit (money out)",
+      "credit": "Credit (money in)",
+      "indicator": "Debit/credit marker",
+      "currency": "Currency",
+      "defaultCurrency": "Currency when the file has no currency column",
+      "decimalSep": "Decimal separator",
+      "decimalSeps": {
+        "comma": "Comma (1 234,56)",
+        "dot": "Dot (1,234.56)"
+      },
+      "description": "Payment details",
+      "descriptionHint": "Pick one or more columns. They are joined together.",
+      "counterparty": "Counterparty",
+      "counterpartyIban": "Counterparty IBAN",
+      "reference": "Reference",
+      "none": "(none)",
+      "column": "Column {letter}: {name}",
+      "preview": "Preview of the first rows",
+      "previewSummary": "{ok, plural, one {# payment} other {# payments}} read, {errors, plural, one {# row} other {# rows}} with problems in the preview.",
+      "saveTemplate": "Remember these settings for files with the same columns",
+      "import": "Import",
+      "cancel": "Choose another file"
+    },
+    "camt": {
+      "title": "ISO 20022 statement (camt.053)",
+      "summary": "{count, plural, one {# payment} other {# payments}} found for account {account}.",
+      "noAccount": "no account number"
+    },
+    "table": {
+      "date": "Date",
+      "amount": "Amount",
+      "amountEur": "Amount in EUR",
+      "counterparty": "Counterparty",
+      "description": "Details",
+      "row": "Row",
+      "problem": "Problem",
+      "content": "Content"
+    },
+    "rowErrors": {
+      "date_missing": "No date",
+      "date_invalid": "Date not recognised",
+      "amount_missing": "No amount",
+      "amount_invalid": "Amount not recognised",
+      "direction_unknown": "Can't tell if money came in or went out",
+      "currency_invalid": "Currency not recognised"
+    },
+    "history": {
+      "title": "Earlier imports",
+      "empty": "No statements uploaded yet.",
+      "file": "File",
+      "uploaded": "Uploaded",
+      "period": "Period",
+      "result": "Result",
+      "resultText": "{imported} new, {duplicates} already imported, {errors} with problems"
+    },
+    "summary": {
+      "title": "Import of {file}",
+      "uploadedBy": "Uploaded {date}",
+      "total": "Rows read",
+      "imported": "New payments",
+      "duplicates": "Already imported",
+      "duplicatesHint": "Skipped, so nothing is counted twice.",
+      "errors": "Rows with problems",
+      "period": "Period",
+      "noValid": "No payments could be imported from this file.",
+      "fxPending": "{count, plural, one {# payment is} other {# payments are}} in another currency. The amount in EUR is added once exchange rates are connected.",
+      "errorsTitle": "Rows we couldn't read",
+      "errorsHint": "Fix them in the file and upload it again. Payments already imported are skipped automatically.",
+      "errorsMore": "Showing the first {shown} of {total}. Download the full list.",
+      "downloadErrors": "Download as CSV",
+      "transactionsTitle": "Payments from this file",
+      "allTransactions": "All transactions",
+      "back": "Back to bank statements",
+      "delete": "Delete this import",
+      "deleteHint": "Removes the import and its payments. You can upload the file again later.",
+      "deleteConfirm": "Yes, delete",
+      "deleted": "The import was deleted.",
+      "reviewLink": "Review the categories"
+    }
+  },
+  "transactions": {
+    "title": "Transactions",
+    "description": "All payments read from your bank statements, newest first.",
+    "empty": "No transactions yet. Upload a bank statement to start.",
+    "upload": "Upload a statement",
+    "count": "{count, plural, one {# transaction} other {# transactions}}",
+    "pageOf": "Page {page} of {pages}",
+    "previous": "Previous",
+    "next": "Next",
+    "noEur": "rate pending",
+    "category": "Category"
+  },
+  "review": {
+    "title": "Review categories",
+    "description": "Every payment gets an ESG category, which decides how it counts towards your carbon footprint. Check the ones we weren't sure about.",
+    "tabs": {
+      "needs_review": "Needs review",
+      "auto": "Categorised automatically",
+      "confirmed": "Confirmed",
+      "excluded": "Not counted"
+    },
+    "tabCount": "{label} ({count})",
+    "excludedHint": "Salaries, taxes, loans, transfers between your own accounts and incoming money don't count towards emissions.",
+    "empty": {
+      "needs_review": "Nothing to review. Well done!",
+      "auto": "No automatically categorised payments.",
+      "confirmed": "No confirmed payments yet.",
+      "excluded": "No payments set aside."
+    },
+    "pending": "{count, plural, one {# payment is} other {# payments are}} still being categorised.",
+    "runNow": "Categorise now",
+    "noAi": "Automatic categorisation with AI isn't switched on, so payments the built-in rules can't place wait here for you.",
+    "aiFailed": "AI categorisation didn't respond. The payments are waiting here; you can try again later.",
+    "ran": "{decided} categorised, {review} need your review.",
+    "category": "Category",
+    "scope": "Scope {scope}",
+    "notCounted": "Not counted",
+    "confidence": "Confidence {percent}",
+    "source": {
+      "rule_org": "Your rule",
+      "rule_global": "Built-in rule",
+      "ai": "AI suggestion",
+      "user": "Chosen by you"
+    },
+    "reason": "Why",
+    "applyToCounterparty": "Use for all payments to {counterparty}",
+    "save": "Save",
+    "saved": "Saved.",
+    "savedRule": "Saved. {count, plural, one {# other payment} other {# other payments}} from this counterparty updated.",
+    "acceptAll": "Accept all suggestions on this page",
+    "acceptAllHint": "Payments still marked \"Unknown\" are left for you.",
+    "accepted": "{count, plural, one {# suggestion} other {# suggestions}} accepted.",
+    "readOnly": "You can look at the categories, but only owners, admins and contributors can change them.",
+    "groups": {
+      "scope1": "Scope 1: fuel and heating you burn",
+      "scope2": "Scope 2: purchased electricity and heat",
+      "scope3": "Scope 3: other purchases",
+      "excluded": "Not counted",
+      "unknown": "Unknown"
+    }
+  },
+  "footprint": {
+    "title": "Carbon footprint",
+    "description": "Emissions for one year, calculated from your categorised payments and, where you have them, measured quantities. Each run is saved and never changed.",
+    "year": "Year",
+    "show": "Show",
+    "calculate": "Calculate {year}",
+    "recalculate": "Calculate {year} again",
+    "calculatedOn": "Last calculated on {date}",
+    "done": "Calculation finished. The figures below are the new run.",
+    "errors": {
+      "tooMany": "There are too many payments in this year to calculate at once. Contact us and we will run it for you.",
+      "failed": "The calculation could not be saved. Please try again.",
+      "planRequired": "A new calculation needs an active plan or trial."
+    },
+    "empty": {
+      "title": "No calculation for {year} yet",
+      "description": "Import your bank statements, check the categories, then calculate the year.",
+      "readOnly": "Nobody has calculated this year yet. Someone who edits data can start it."
+    },
+    "totals": "Totals",
+    "tiles": {
+      "scope1": "Scope 1 (direct emissions)",
+      "scope2": "Scope 2 (location-based)",
+      "scope3": "Scope 3 (value chain)",
+      "total": "Total"
+    },
+    "marketBased": "Scope 2 market-based: {value}. Shown apart and never added to the total.",
+    "byCategory": "By category",
+    "byCategoryHint": "Spend estimates use what you paid; measured activity uses litres or kWh and is more precise.",
+    "noLines": "No payment could be counted yet.",
+    "scope": "Scope {scope}",
+    "columns": {
+      "category": "Category",
+      "method": "Method",
+      "payments": "Lines",
+      "spend": "Spend",
+      "emissions": "Emissions"
+    },
+    "methods": {
+      "spend": "Spend estimate",
+      "activity": "Measured activity"
+    },
+    "notCounted": {
+      "title": "Not counted yet",
+      "hint": "These lines are left out of the totals until the missing information is added.",
+      "reasons": {
+        "needs_quantity": "{count, plural, one {# fuel or energy payment} other {# fuel or energy payments}} ({amount})",
+        "uncategorised": "{count, plural, one {# payment} other {# payments}} without a category ({amount})",
+        "no_eur_amount": "{count, plural, one {# payment} other {# payments}} in a currency without a euro rate yet ({amount})",
+        "unfactored": "{count, plural, one {# payment} other {# payments}} in a category without an emission factor yet ({amount})",
+        "unknown_category": "{count, plural, one {# line} other {# lines}} with a category the calculation does not know ({amount})"
+      },
+      "next": {
+        "needs_quantity": "Add the litres or kWh from the invoice.",
+        "uncategorised": "Choose a category for them.",
+        "no_eur_amount": "Exchange rates from the European Central Bank are coming.",
+        "unfactored": "Raw materials and waste need a more specific category or the quantity; we are adding them.",
+        "unknown_category": "Please tell us; this should not happen."
+      },
+      "reviewLink": "Open the review",
+      "quantitiesLink": "Add quantities"
+    },
+    "sources": "Spend estimates: EXIOBASE 3.8.2 (2019, CC BY-SA 4.0; Stadler et al. 2018), prices adjusted with the Eurostat HICP, VAT taken out for VAT-registered companies. Electricity: EEA and AIB. Global warming potentials: IPCC AR6. Spend-based figures are estimates."
+  },
+  "quantities": {
+    "title": "Quantities",
+    "description": "Litres of fuel, kWh of electricity and m³ of gas from your bills or fuel cards. Quantities give a much more precise footprint than amounts paid.",
+    "year": "Year",
+    "show": "Show",
+    "saved": "Quantity saved. Calculate the year again on the Carbon footprint page to include it.",
+    "deleted": "Quantity removed.",
+    "groups": {
+      "vehicles": "Vehicles",
+      "heating": "Heating and other fuels",
+      "electricity": "Electricity"
+    },
+    "units": {
+      "l": "litres",
+      "kg": "kg",
+      "t": "tonnes",
+      "m3": "m³",
+      "kWh": "kWh",
+      "MWh": "MWh",
+      "kWh_gcv": "kWh (gas bill)",
+      "MWh_gcv": "MWh (gas bill)"
+    },
+    "waiting": {
+      "title": "{count, plural, one {# payment waits for a quantity} other {# payments wait for a quantity}}",
+      "hint": "Fuel and energy payments are counted from the quantity bought. Add it from the invoice or fuel card statement.",
+      "add": "Add quantity",
+      "action": "Action"
+    },
+    "form": {
+      "title": "Add a quantity",
+      "editTitle": "Correct a quantity",
+      "hint": "Take the figure from the invoice, the meter or the fuel card statement.",
+      "forPayment": "For the payment: {payment}",
+      "type": "Fuel or energy",
+      "quantity": "Quantity",
+      "quantityHint": "For example 1 250,5",
+      "unit": "Unit",
+      "periodFrom": "From",
+      "periodTo": "To",
+      "periodHint": "The period the quantity covers, at most one year.",
+      "site": "Site",
+      "vehicle": "Vehicles",
+      "none": "Not specified",
+      "note": "Note",
+      "noteHint": "Optional, for example the invoice number.",
+      "add": "Add",
+      "update": "Save changes",
+      "cancel": "Cancel"
+    },
+    "errors": {
+      "type": "Choose a fuel or energy.",
+      "quantity": "Enter a number greater than zero.",
+      "unit": "Choose a unit from the list.",
+      "date": "Enter a valid date.",
+      "periodOrder": "The end date is before the start date.",
+      "periodLength": "A quantity can cover at most one year.",
+      "note": "The note is too long (500 characters at most).",
+      "alreadyLinked": "This payment already has a quantity. Correct that one instead.",
+      "notAllowed": "Your role cannot change data.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "list": {
+      "title": "Quantities for {year}",
+      "empty": "No quantities for this year yet.",
+      "period": "Period",
+      "where": "Site or vehicles",
+      "fromPayment": "From a payment",
+      "edit": "Edit",
+      "delete": "Delete",
+      "actions": "Actions"
+    },
+    "footnote": "LPG and CNG are counted in kilograms for now: we have no official energy content per litre for them yet. Kilometres travelled come in a later step."
+  },
+  "questionnaire": {
+    "title": "ESG questionnaire",
+    "subtitle": "The Basic Module of the Voluntary Standard for sustainability reporting (VSME), disclosures B1–B11. Every answer is saved straight away.",
+    "year": "Year",
+    "show": "Show",
+    "sections": "Sections",
+    "progress": {
+      "title": "Progress for {year}",
+      "summary": "{done} of {required} required questions answered ({percent}%)."
+    },
+    "smallRelief": "The company has 10 or fewer employees, so energy, water and waste (B3, B6, B7) are voluntary.",
+    "source": "The questions follow Delegated Regulation (EU) 2026/1560, Annex I. The report is a self-declaration, not a certificate.",
+    "evidenceCount": "{count, plural, one {# file} other {# files}}",
+    "state": {
+      "count": "{done} of {required}",
+      "optional": "Optional",
+      "started": "Started",
+      "complete": "Complete",
+      "draft": "Incomplete",
+      "not_applicable": "Not applicable",
+      "omitted": "Omitted",
+      "empty": "Not answered"
+    },
+    "back": "All sections",
+    "sectionNav": "Previous and next section",
+    "sectionMeta": "{year} · Annex I, para {para} · {done} of {required} required answered",
+    "readOnly": "You can look at the answers. To change them, ask an owner or admin to assign you the \"Questionnaire\" section.",
+    "para": "para {para}",
+    "requirement": {
+      "required": "required",
+      "optional": "if applicable",
+      "smallVoluntary": "voluntary with 10 or fewer employees"
+    },
+    "choose": "Choose",
+    "yesno": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "save": {
+      "saving": "Saving…",
+      "saved": "Saved."
+    },
+    "suggestion": {
+      "profile": "From your company profile",
+      "calc": "From your data",
+      "use": "Use this"
+    },
+    "closed": {
+      "notApplicable": "Not applicable",
+      "omitted": "Omitted",
+      "answerInstead": "Answer after all"
+    },
+    "cannot": {
+      "summary": "Cannot answer this?",
+      "notApplicable": "This does not apply to us",
+      "omitted": "We omit it as an exception",
+      "omittedHelp": "For example a trade secret, or information whose disclosure would seriously harm your commercial position (Annex I, para 22). The report will say it was omitted.",
+      "reason": "Reason",
+      "save": "Save"
+    },
+    "table": {
+      "row": "Row {n}",
+      "add": "Add row",
+      "remove": "Remove row {n}",
+      "actions": "Actions",
+      "rowHeader": "Row"
+    },
+    "invalid": {
+      "required": "Fill in this field.",
+      "not_a_number": "Enter a number, for example 1250.5.",
+      "negative": "The value cannot be negative.",
+      "not_an_integer": "Enter a whole number.",
+      "percent_range": "The percentage must be between 0 and 100.",
+      "too_long": "The text is too long.",
+      "not_a_url": "Enter a full address, for example https://example.com.",
+      "unknown_option": "Choose from the list.",
+      "bad_table": "The table could not be saved. Reload the page.",
+      "reason": "Give a reason."
+    },
+    "evidence": {
+      "title": "Evidence",
+      "intro": "Upload the documents your answers are based on: bills, statements from your waste contractor, policies. Only people in your company can see them.",
+      "none": "No files uploaded yet.",
+      "choose": "File",
+      "hint": "PDF, image, Excel, Word or CSV, up to 10 MB.",
+      "upload": "Upload",
+      "uploaded": "Uploaded: {name}",
+      "remove": "Remove",
+      "removeFile": "Remove {name}",
+      "empty": "Choose a file.",
+      "tooLarge": "The file is larger than 10 MB.",
+      "badType": "This type of file is not accepted. Upload a PDF, image, Excel, Word or CSV file.",
+      "meta": "{size} KB · {date}"
+    }
+  },
+  "score": {
+    "title": "ESG score",
+    "subtitle": "How complete your data is and how you do on environment (E), social (S) and governance (G).",
+    "year": "Year",
+    "show": "Show",
+    "total": "Overall score",
+    "outOf": "out of 100",
+    "band": "Band {band}",
+    "noScore": "No score yet",
+    "noScoreHelp": "Fill in the questionnaire and calculate your footprint to get a score.",
+    "preliminary": "Preliminary",
+    "preliminaryHelp": "Less than 50% of the data is in, so the score is preliminary.",
+    "completeness": "Data completeness",
+    "completenessValue": "{percent}%",
+    "completenessHelp": "How many of the required questions are answered. Energy and emissions (B3) count double.",
+    "pillars": {
+      "title": "Score by area",
+      "E": "Environment",
+      "S": "Social",
+      "G": "Governance",
+      "points": "{earned} of {possible} points",
+      "noData": "No data yet",
+      "weight": "weight {weight}%"
+    },
+    "improve": {
+      "title": "How to improve your score",
+      "none": "No suggestions right now.",
+      "gain": "up to +{gain} points",
+      "open": "Go to {section}",
+      "openPlan": "Go to the action plan"
+    },
+    "sectionsTitle": "Completeness by section",
+    "sectionNone": "No required questions",
+    "breakdown": {
+      "title": "How it was calculated",
+      "rule": "Rule",
+      "status": "Status",
+      "points": "Points"
+    },
+    "state": {
+      "earned": "Met",
+      "partial": "Partly met",
+      "not_earned": "Not met",
+      "not_applicable": "Not applicable",
+      "missing": "No data",
+      "later": "Coming later"
+    },
+    "methodologyLink": "Methodology (version {version})",
+    "disclaimer": "The ESG score is a self-assessment based on the data you enter. It is not a rating, credit score or certificate.",
+    "rules": {
+      "E1": {
+        "name": "Scope 1 and 2 emissions reported",
+        "basis": "B3: Scope 1 and location-based Scope 2 are both answered.",
+        "how": "Calculate your footprint and enter Scope 1 and 2 in B3."
+      },
+      "E2": {
+        "name": "Scope 3 estimated",
+        "basis": "The footprint for the year includes Scope 3 (value chain) emissions.",
+        "how": "Import a full year of bank statements so your purchases count in Scope 3."
+      },
+      "E3": {
+        "name": "Mostly measured data",
+        "basis": "At least half of the counted emissions come from measured quantities (litres, kWh), not from amounts spent.",
+        "how": "Enter litres of fuel and kWh of electricity on the Quantities page."
+      },
+      "E4": {
+        "name": "Renewable electricity",
+        "basis": "B3: share of renewable electricity, points in proportion (100% gives 15 points).",
+        "how": "Switch to a renewable electricity tariff and enter the renewable share in B3."
+      },
+      "E5": {
+        "name": "Emission intensity compared with your sector",
+        "basis": "Your emissions per euro of turnover compared with similar companies. Comes when sector comparisons are available."
+      },
+      "E6": {
+        "name": "Reduction target",
+        "basis": "An active target to cut Scope 1 and 2 (or 1, 2 and 3) emissions, set on the Action plan page.",
+        "how": "Set a reduction target on the Action plan page."
+      },
+      "E7": {
+        "name": "Reduction actions under way",
+        "basis": "Actions from your plan that are in progress or done, points in proportion (2 or more give 10 points).",
+        "how": "Add actions to your plan and start them."
+      },
+      "E8": {
+        "name": "Environmental policy",
+        "basis": "B2: a policy on climate, pollution, water, biodiversity or circular economy.",
+        "how": "Write an environmental policy and tick it in B2."
+      },
+      "E9": {
+        "name": "Environmental management certification",
+        "basis": "B1: ISO 14001, ISO 50001 or EMAS is listed.",
+        "how": "Consider ISO 14001 or EMAS, and list it in B1."
+      },
+      "S1": {
+        "name": "Policy for your own workforce",
+        "basis": "B2: a policy on your own workforce, including health and safety.",
+        "how": "Write a workforce and health and safety policy and tick it in B2."
+      },
+      "S2": {
+        "name": "Accident rate compared with your sector",
+        "basis": "Your accident rate compared with similar companies. Comes when sector comparisons are available."
+      },
+      "S3": {
+        "name": "Training",
+        "basis": "B10: average training hours per employee, points in proportion (20 hours or more gives 15 points).",
+        "how": "Plan training for your staff and enter the average hours in B10."
+      },
+      "S4": {
+        "name": "Gender pay gap reported",
+        "basis": "B10: the gender pay gap is given. Not counted when the law does not require it.",
+        "how": "Calculate the gender pay gap and enter it in B10."
+      },
+      "S5": {
+        "name": "Collective bargaining",
+        "basis": "B10: some employees are covered by a collective agreement.",
+        "how": "Enter the share of employees covered by a collective agreement in B10."
+      },
+      "S6": {
+        "name": "Minimum wage",
+        "basis": "B10: everyone is paid at least the applicable minimum wage.",
+        "how": "Check that all pay meets the minimum wage and answer B10."
+      },
+      "S7": {
+        "name": "Policy for communities or consumers",
+        "basis": "B2: a policy on affected communities or on consumers and end-users.",
+        "how": "Write a policy on local communities or on your customers and tick it in B2."
+      },
+      "G1": {
+        "name": "Business conduct policy",
+        "basis": "B2: a policy on business conduct, such as anti-corruption.",
+        "how": "Adopt an anti-corruption and business conduct policy and tick it in B2."
+      },
+      "G2": {
+        "name": "No corruption convictions or fines",
+        "basis": "B11: no convictions or fines for corruption or bribery in the year.",
+        "how": "Answer B11."
+      },
+      "G3": {
+        "name": "Business conduct in practice",
+        "basis": "B2: business conduct practices, such as a code of conduct.",
+        "how": "Put a code of conduct in place and tick practices in B2."
+      },
+      "G4": {
+        "name": "Person responsible for ESG",
+        "basis": "A named person responsible for ESG. Comes with a later version of the questionnaire."
+      },
+      "G5": {
+        "name": "Whistleblowing channel",
+        "basis": "A channel to report wrongdoing. Comes with a later version of the questionnaire."
+      }
+    },
+    "answeredOnly": "On answered questions only: {score} out of 100. Fill in what's missing to bring the overall score closer to this."
+  },
+  "methodology": {
+    "title": "ESG score methodology",
+    "intro": "How we calculate the ESG score and data completeness. Every point comes from an answer in the questionnaire or from the calculated carbon footprint. No artificial intelligence is used for the score.",
+    "version": "Version {version}",
+    "notRating": "The ESG score is a self-assessment based on the data the company enters. It is not a rating from a rating agency, a credit score, a certificate or a label.",
+    "pillarsTitle": "Areas and weights",
+    "pillarsText": "The score has three areas: environment (45%), social (35%) and governance (20%). Each area has rules worth 100 points in total. An area score is the points earned divided by the points possible from the rules that have data. The overall score is the weighted sum. If an area has no data yet, the weights of the others are rescaled.",
+    "missingText": "Missing data earns no points: a rule without an answer counts as not met. So a company with little data can't get a high score. We also show the score on answered questions only. Rules marked \"coming later\" give no points until the feature they need is added. Rules that don't apply are left out.",
+    "rulesTitle": "Rules",
+    "rule": "Rule",
+    "basis": "What is checked",
+    "points": "Points",
+    "later": "coming later",
+    "bandsTitle": "Bands",
+    "bandsText": "A: 80 and above · B: 65–79 · C: 50–64 · D: 35–49 · E: below 35.",
+    "completenessTitle": "Data completeness",
+    "completenessText": "Completeness is the share of required questions in the Basic Module (B1–B11) that are answered or marked not applicable. Questions in B3 (energy and emissions) count double. Questions omitted as an exception (para 22) do not count. Below 50% completeness the score is shown as preliminary. With 10 or fewer employees, the questions in B3, B6 and B7 are voluntary and do not count.",
+    "sourcesTitle": "Sources",
+    "sourcesText": "The questions follow the Voluntary Standard for sustainability reporting, Delegated Regulation (EU) 2026/1560, Annex I. Emissions are calculated with the GHG Protocol and factors from official EU and Bulgarian sources.",
+    "assumptionsTitle": "Assumptions in version 2",
+    "assumptionsText": "Full training points at 20 or more hours per employee per year on average. Full action points at 2 or more actions in progress or done. Weights and points are a first version and will be tuned with experts; every change gets a new version."
+  },
+  "passport": {
+    "title": "ESG Passport",
+    "subtitle": "Greenhouse gas emissions",
+    "eik": "UIC (ЕИК)",
+    "nace": "NACE",
+    "period": "Period",
+    "version": "Version {version}",
+    "issued": "Issued",
+    "validUntil": "Valid until",
+    "page": "Page {page} of {pages}",
+    "kpi": {
+      "total": "Total emissions",
+      "change": "{change} vs {year}",
+      "perEmployee": "Per employee",
+      "perRevenue": "Per €1 million of revenue",
+      "electricity": "Electricity bought",
+      "notAvailable": "Not provided"
+    },
+    "scopes": {
+      "title": "Emissions by scope",
+      "scope1": "Scope 1: direct emissions (fuels burnt by the company)",
+      "scope2": "Scope 2: purchased electricity and heat (location-based)",
+      "scope3": "Scope 3: value chain (estimated from spend)",
+      "total": "Total"
+    },
+    "categories": {
+      "title": "Largest sources",
+      "other": "Other"
+    },
+    "quality": {
+      "title": "How the figures were obtained",
+      "activity": "Measured quantities (litres, kWh)",
+      "spend": "Estimated from spend",
+      "counted": "{counted} of {total} payments and quantities are counted.",
+      "notCounted": "Items not counted yet: {count}, worth {amount}.",
+      "allCounted": "Every payment and quantity of the period is counted."
+    },
+    "verify": {
+      "title": "Check this passport",
+      "text": "Scan the code or open {url} and enter the code below to see whether this passport is still valid.",
+      "code": "Verification code",
+      "hash": "Data fingerprint (SHA-256)"
+    },
+    "method": {
+      "title": "Methodology",
+      "standard": "Emissions are calculated following the GHG Protocol Corporate Standard and reported as CO₂ equivalent with the global warming potentials of the IPCC Sixth Assessment Report (AR6).",
+      "scope2": "Scope 2 is reported location-based (average grid mix). Market-based, shown for information and not added to the total: {value}.",
+      "scope3": "Scope 3 is estimated from spend with environmentally extended input-output factors (EXIOBASE), after removing VAT where it is recovered and adjusting for inflation.",
+      "coverage": "This passport covers greenhouse gas emissions of the period. It is based on the company's bank payments and the quantities it entered.",
+      "sources": "Emission factor sources",
+      "source": "Source",
+      "year": "Data year",
+      "engine": "Calculation engine {engine}, calculated on {date}."
+    },
+    "disclaimer": {
+      "title": "Important",
+      "text": "This report was prepared by the company from data it provided. Greenhouse gas emissions are calculated with the GHG Protocol methodology and the emission factors listed, and presented as in VSME disclosure B3. It is not a full VSME report, and it is not an audit or assurance engagement unless explicitly stated."
+    },
+    "status": {
+      "issued": "Valid",
+      "superseded": "Replaced by a newer version",
+      "revoked": "Revoked",
+      "expired": "Expired"
+    },
+    "esg": {
+      "subtitle": "Environment, social and governance",
+      "hours": "h",
+      "noData": "no data",
+      "noAnswers": "No answers in this area yet.",
+      "source": "From the company's ESG questionnaire for the same year (VSME Basic Module, sections B1–B11).",
+      "pillars": {
+        "E": "Environment",
+        "S": "Social",
+        "G": "Governance"
+      },
+      "score": {
+        "title": "ESG score",
+        "band": "band",
+        "total": "{score} out of 100 points",
+        "note": "Methodology {methodology}, published on the Methodology page. Questionnaire completeness: {percent}%. The score is not a rating or a certificate.",
+        "notShown": "The score is shown once the questionnaire is at least 50% complete. It is {percent}% complete now."
+      },
+      "facts": {
+        "energyMwh": "Energy used",
+        "renewableShare": "Renewable energy share",
+        "waterM3": "Water withdrawn",
+        "wasteT": "Waste",
+        "wasteDiverted": "Waste sent for recycling or reuse",
+        "employees": "Employees",
+        "womenShare": "Share of women",
+        "accidents": "Work-related accidents",
+        "trainingHours": "Training per employee per year",
+        "minimumWage": "At least minimum wage for all",
+        "collectiveBargaining": "Covered by collective agreements",
+        "payGap": "Gender pay gap",
+        "convictions": "Convictions for corruption or bribery",
+        "finesEur": "Fines for corruption or bribery",
+        "policies": "Topics with a written policy"
+      },
+      "policies": {
+        "title": "Policies",
+        "none": "No written policies given.",
+        "public": "public"
+      },
+      "labels": {
+        "title": "Sustainability certifications and labels",
+        "none": "None given."
+      },
+      "plan": {
+        "title": "Reduction plan",
+        "noTarget": "No reduction target set.",
+        "target": "Target: −{pct} {scope} by {year}, compared with {base} ({baseKg}).",
+        "done": "Completed actions",
+        "noneDone": "No completed actions yet.",
+        "inProgress": "Actions in progress: {count}.",
+        "note": "Self-declared by the company from its action plan. Not validated by a third party."
+      }
+    }
+  },
+  "reports": {
+    "title": "ESG Passport",
+    "description": "A two-page summary of your greenhouse gas emissions with a code anyone can check. Each passport is frozen when issued; a correction becomes a new version.",
+    "issue": {
+      "title": "Issue a passport",
+      "year": "Year",
+      "language": "Language of the passport",
+      "action": "Issue passport for {year}",
+      "onlyAdmins": "Only owners, admins and approvers can issue a passport.",
+      "noYears": "Calculate a year on the Footprint page first.",
+      "checks": {
+        "calculation": "The year has a calculated footprint",
+        "eik": "The company profile has a UIC (ЕИК)",
+        "coverage": "At least 95% of the spending is counted in the figures"
+      },
+      "fix": {
+        "calculation": "Calculate the year",
+        "eik": "Add the UIC",
+        "coverage": "See what is missing"
+      },
+      "uses": "The passport uses the calculation of {date}. If your data changed since then, calculate again first.",
+      "show": "Show",
+      "needsApproval": "You can issue after a second person approves. See “Approval” below."
+    },
+    "list": {
+      "title": "Issued passports",
+      "empty": "No passport issued yet.",
+      "period": "Period",
+      "version": "Version",
+      "status": "Status",
+      "issued": "Issued",
+      "validUntil": "Valid until",
+      "code": "Code",
+      "actions": "Actions",
+      "download": "PDF ({language})",
+      "verifyPage": "Public check page",
+      "revoke": "Revoke",
+      "revokeReason": "Reason for revoking",
+      "revokeHint": "Not shown outside your company. The check page will show that the document was revoked.",
+      "revokeConfirm": "Revoke",
+      "revokedBecause": "Revoked: {reason}",
+      "downloadXlsx": "Excel ({language})"
+    },
+    "languages": {
+      "bg": "Bulgarian",
+      "en": "English"
+    },
+    "issued": "Passport issued. Download it below or share its check page.",
+    "revoked": "The passport was revoked.",
+    "errors": {
+      "not_ready": "The passport cannot be issued yet. Fix the items marked above.",
+      "failed": "The passport could not be issued. Try again.",
+      "reason": "Write a reason of 3 to 500 characters.",
+      "revoke": "The passport could not be revoked.",
+      "plan_required": "Issuing a passport needs an active plan or trial.",
+      "approval_required": "The report is not approved, or the data changed after the approval. Send it for approval again."
+    },
+    "tabs": {
+      "label": "Document type",
+      "passport": "ESG Passport",
+      "vsme": "VSME report"
+    }
+  },
+  "verify": {
+    "title": "Check an ESG Passport or report",
+    "description": "Enter the code printed on the document next to the QR code.",
+    "code": "Verification code",
+    "codeHint": "12 letters and digits, for example 7K3M-Q9TX-4HDE",
+    "action": "Check",
+    "invalid": "That does not look like a verification code. Check the 12 characters and try again.",
+    "notFound": "No document has this code. Check the characters or ask the company for the document.",
+    "result": "ESG Passport of {company}",
+    "statusLabel": "Status",
+    "statusText": {
+      "issued": "This document is valid.",
+      "superseded": "There is a newer version of this document.",
+      "revoked": "The company has revoked this document.",
+      "expired": "This document has expired."
+    },
+    "newer": "Check the newer version",
+    "company": "Company",
+    "eik": "UIC (ЕИК)",
+    "period": "Period",
+    "version": "Version",
+    "issued": "Issued",
+    "validUntil": "Valid until",
+    "totals": "Headline figures",
+    "total": "Total emissions",
+    "perEmployee": "Per employee",
+    "hash": "Data fingerprint (SHA-256)",
+    "hashHint": "The PDF holds the same fingerprint and the data it was printed from.",
+    "selfDeclared": "Prepared by the company from its own data. It is not an audit or assurance engagement.",
+    "another": "Check another code",
+    "kind": {
+      "label": "Document type",
+      "esg_passport": "ESG Passport",
+      "vsme_basic": "VSME report, Basic Module"
+    },
+    "resultVsme": "VSME report of {company}",
+    "score": "ESG score",
+    "scoreValue": "band {band} ({total} out of 100)",
+    "noFigures": "The report has no footprint calculation. Emissions are given in section B3 of the report itself."
+  },
+  "billing": {
+    "title": "Billing",
+    "description": "Your plan, payments and invoices.",
+    "notSme": "Plans are for companies that report their own ESG profile. There is nothing to pay for your type of organisation at the moment.",
+    "checkout": {
+      "success": "Thank you! Your payment went through. The plan updates within a minute and the invoice appears below.",
+      "cancel": "Checkout was cancelled. Nothing was charged."
+    },
+    "errors": {
+      "not_configured": "Online payment isn't switched on yet. Contact us to choose a plan.",
+      "failed": "We couldn't open the payment page. Please try again.",
+      "eik_missing": "The invoice needs your company's ЕИК (company ID). Add it before paying.",
+      "eikFix": "Go to the company profile"
+    },
+    "current": {
+      "title": "Current plan",
+      "trialEnds": "Trial ends",
+      "renewsOn": "Renews on",
+      "endsOn": "Ends on",
+      "interval": "Billed",
+      "people": "People",
+      "peopleUsed": "{used} of {limit} (members and open invitations)"
+    },
+    "access": {
+      "trial": "Trial: {days, plural, one {# day left} other {# days left}}",
+      "active": "Active",
+      "past_due": "Payment failed",
+      "trial_ended": "Trial ended",
+      "inactive": "Not active"
+    },
+    "explain": {
+      "trial": "During the trial you have everything in the Growth plan. No card needed.",
+      "active": "You can change the plan or the card, or cancel, under “Manage subscription”.",
+      "past_due": "Stripe will try the payment again. Everything keeps working meanwhile. Update your card under “Manage subscription”.",
+      "trial_ended": "Your data stays visible and you can download it. To upload, calculate or issue a passport, choose a plan.",
+      "inactive": "Your data stays visible and you can download it. To upload, calculate or issue a passport, choose a plan."
+    },
+    "onlyOwner": "Only the organisation's owner can change the plan and see invoices.",
+    "manage": "Manage subscription",
+    "plansTitle": "Choose a plan",
+    "plans": {
+      "trial": {
+        "name": "Trial"
+      },
+      "starter": {
+        "name": "Starter",
+        "tagline": "For a small company that needs an ESG Passport for a bank or a customer."
+      },
+      "growth": {
+        "name": "Growth",
+        "tagline": "For a company that reports under VSME and works as a team."
+      }
+    },
+    "features": {
+      "members": "Up to {count, plural, one {# person} other {# people}}",
+      "passport": "ESG Passport",
+      "vsmeBasic": "VSME report (Basic Module) – coming soon",
+      "shareLinks": "Share links for banks and customers – coming soon",
+      "actionPlan": "Action plan – coming soon",
+      "included": "Included:",
+      "notIncluded": "Not included:"
+    },
+    "price": {
+      "year": "{amount} a year",
+      "month": "{amount} a month",
+      "perMonth": "≈ {amount} a month"
+    },
+    "interval": {
+      "month": "monthly",
+      "year": "yearly"
+    },
+    "choose": "Choose {plan}, {interval}",
+    "vatNote": "Prices exclude VAT. VAT is added at checkout based on your company's country and VAT number. If you are in a trial, payment starts when it ends.",
+    "invoices": {
+      "title": "Invoices",
+      "description": "Invoices are issued by the platform with a ten-digit number, as the Bulgarian VAT Act requires, on the day of payment.",
+      "empty": "No invoices yet.",
+      "number": "Number",
+      "date": "Date",
+      "total": "Total",
+      "download": "Download",
+      "creditNote": "credit note",
+      "pdf": {
+        "bg": "PDF in Bulgarian",
+        "en": "PDF in Bulgarian and English"
+      }
+    }
+  },
+  "invoice": {
+    "title": "Invoice",
+    "creditNote": "Credit note",
+    "original": "Original",
+    "number": "Number",
+    "issueDate": "Date of issue",
+    "taxEventDate": "Date of the taxable event",
+    "relatedInvoice": "Relates to invoice",
+    "seller": "Supplier",
+    "buyer": "Customer",
+    "eik": "Company ID (EIK)",
+    "vatNo": "VAT No.",
+    "address": "Address",
+    "service": "Service",
+    "period": "Period",
+    "quantity": "Qty",
+    "unitPrice": "Unit price",
+    "amount": "Amount",
+    "taxBase": "Taxable amount",
+    "vatAt": "VAT {rate}%",
+    "vat": "VAT",
+    "total": "Total",
+    "paid": {
+      "card": "Paid by card on {date}.",
+      "other": "Paid on {date}."
+    },
+    "lines": {
+      "subscription": {
+        "starter": {
+          "year": "ESG platform subscription, Starter plan, yearly"
+        },
+        "growth": {
+          "month": "ESG platform subscription, Growth plan, monthly",
+          "year": "ESG platform subscription, Growth plan, yearly"
+        }
+      },
+      "proration": "Adjustment for a plan change",
+      "discount": "Discount",
+      "other": "Subscription service"
+    },
+    "basis": {
+      "reverse_charge": "Reverse charge: Art. 21(2) of the Bulgarian VAT Act and Art. 196 of Directive 2006/112/EC. VAT is accounted for by the customer.",
+      "outside_scope": "No Bulgarian VAT: the place of supply is outside Bulgaria (Art. 21(2) of the Bulgarian VAT Act).",
+      "exempt": "No VAT charged: the supplier is not registered for VAT in Bulgaria."
+    },
+    "signatureNote": "A signature and stamp are not required on this invoice.",
+    "relatedInvoiceDate": "{number} of {date}",
+    "viesChecked": "Checked in VIES on {date}",
+    "viesRequest": "Checked in VIES on {date}, no. {id}"
+  },
+  "crm": {
+    "title": "Companies",
+    "subtitle": "The companies you work with: their stage, contacts, tasks, notes and history.",
+    "add": "Add company",
+    "back": "Back to companies",
+    "unnamed": "Unnamed user",
+    "saved": "Saved.",
+    "save": "Save changes",
+    "create": "Add company",
+    "eikShort": "ЕИК {eik}",
+    "count": "{count, plural, one {# company} other {# companies}}",
+    "export": "Download CSV",
+    "archive": "Archive",
+    "restore": "Restore",
+    "archivedOn": "Archived on {date}",
+    "archiveHint": "Archived companies are hidden from the list and the board, but keep all their history. You can restore them at any time.",
+    "fields": {
+      "name": "Company name",
+      "eik": "ЕИК",
+      "eikHint": "9 or 13 digits. Optional, but it prevents duplicates.",
+      "nace": "Economic activity (NACE)",
+      "naceHint": "Start typing a code or a word, e.g. 49.41 or freight.",
+      "sizeBand": "Size",
+      "website": "Website",
+      "city": "City",
+      "stage": "Stage",
+      "noStage": "No stage",
+      "manager": "Relationship manager",
+      "nobody": "Nobody",
+      "notSet": "Not set",
+      "tags": "Tags",
+      "tag": "Tag",
+      "tagsHint": "Separate tags with commas, e.g. transport, Sofia, key client."
+    },
+    "filters": {
+      "search": "Search",
+      "searchHint": "Name, ЕИК or city",
+      "all": "All",
+      "sort": "Sort by",
+      "sortName": "Name",
+      "sortUpdated": "Last changed",
+      "sortCreated": "Newest",
+      "archived": "Show archived",
+      "apply": "Show",
+      "clear": "Clear filters"
+    },
+    "view": {
+      "label": "View",
+      "list": "List",
+      "board": "Board"
+    },
+    "board": {
+      "move": "Move",
+      "moveLabel": "Stage for {name}"
+    },
+    "pagination": {
+      "label": "Pages",
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page {page} of {pages}"
+    },
+    "empty": {
+      "title": "No companies yet",
+      "text": "Add the companies you work with to follow their ESG data, contacts and tasks in one place.",
+      "filteredTitle": "No companies match",
+      "filteredText": "Change or clear the filters."
+    },
+    "new": {
+      "title": "Add company",
+      "subtitle": "Only the name is required. You can fill in the rest later."
+    },
+    "tabs": {
+      "label": "Company sections",
+      "overview": "Overview",
+      "requests": "Requests",
+      "contacts": "Contacts",
+      "tasks": "Tasks",
+      "notes": "Notes",
+      "timeline": "History"
+    },
+    "overview": {
+      "details": "Company details",
+      "recent": "Recent history",
+      "allTimeline": "See the full history",
+      "openTasks": "Open tasks",
+      "platform": "On the platform",
+      "linked": "Linked",
+      "notLinked": "Not linked yet",
+      "manage": "Archive or delete"
+    },
+    "delete": {
+      "open": "Delete company",
+      "warning": "This deletes the company with its contacts, tasks and notes. It cannot be undone. Archive it instead if you may need it again.",
+      "confirm": "I want to delete {name} for good",
+      "button": "Delete for good"
+    },
+    "contacts": {
+      "empty": "No contacts yet.",
+      "new": "Add contact",
+      "fullName": "Full name",
+      "role": "Position",
+      "roleHint": "For example, manager or chief accountant.",
+      "email": "Email",
+      "phone": "Phone",
+      "language": "Language for messages",
+      "languages": {
+        "bg": "Bulgarian",
+        "en": "English"
+      },
+      "add": "Add contact",
+      "save": "Save contact",
+      "saved": "Contact saved.",
+      "edit": "Edit {name}",
+      "remove": "Remove contact",
+      "removeHint": "Their tasks and notes stay on the company. Only their name is kept in the history."
+    },
+    "tasks": {
+      "empty": "No tasks for this company.",
+      "new": "New task",
+      "title": "Task",
+      "due": "Due date",
+      "assignee": "Assigned to",
+      "nobody": "Nobody",
+      "about": "About",
+      "aboutCompany": "The company",
+      "add": "Add task",
+      "dueOn": "due {date}",
+      "overdue": "Overdue",
+      "done": "Done",
+      "complete": "Mark \"{title}\" as done",
+      "reopen": "Reopen \"{title}\"",
+      "delete": "Delete task \"{title}\""
+    },
+    "notes": {
+      "empty": "No notes yet.",
+      "new": "New note",
+      "edit": "Edit note",
+      "add": "Add note",
+      "save": "Save note",
+      "cancel": "Cancel",
+      "editButton": "Edit",
+      "edited": "edited",
+      "delete": "Delete note"
+    },
+    "timeline": {
+      "intro": "Recorded automatically when something changes. Nobody can edit it.",
+      "empty": "Nothing has happened yet.",
+      "system": "System",
+      "fields": {
+        "name": "name",
+        "eik": "ЕИК",
+        "nace": "economic activity",
+        "size": "size",
+        "city": "city",
+        "website": "website"
+      },
+      "types": {
+        "accountCreated": "Added the company.",
+        "stageChanged": "Moved from {from} to {to}.",
+        "managerChanged": "Made {name} the relationship manager.",
+        "tagsAdded": "Added tags: {tags}.",
+        "tagsRemoved": "Removed tags: {tags}.",
+        "updated": "Changed {fields}.",
+        "archived": "Archived the company.",
+        "restored": "Restored the company.",
+        "contactAdded": "Added contact {name}.",
+        "contactUpdated": "Updated contact {name}.",
+        "contactRemoved": "Removed contact {name}.",
+        "taskCreated": "Added task \"{title}\".",
+        "taskCompleted": "Completed task \"{title}\".",
+        "taskReopened": "Reopened task \"{title}\".",
+        "noteAdded": "Added a note.",
+        "other": "Made a change.",
+        "request": {
+          "sent": "Request for {year} sent",
+          "opened": "The company opened the request for {year}",
+          "in_progress": "The company started on the request for {year}",
+          "submitted": "The company answered the request for {year}",
+          "accepted": "Answer for {year} accepted",
+          "rejected": "Answer for {year} sent back",
+          "declined": "The company declined the request for {year}",
+          "withdrawn": "Request for {year} withdrawn",
+          "expired": "Request for {year} expired"
+        }
+      },
+      "company": "The company"
+    },
+    "csv": {
+      "updated": "Last changed"
+    },
+    "requests": {
+      "empty": "No requests to this company yet.",
+      "new": "New request",
+      "byEik": "The company has an ЕИК: if it's on the platform, the request goes straight to its inbox. Otherwise you get a link to send.",
+      "byLink": "The company has no ЕИК in your list, so you'll get a link to send to it."
+    }
+  },
+  "tasksPage": {
+    "title": "Tasks",
+    "subtitle": "Follow-ups for the companies you work with.",
+    "hint": "Add tasks from a company's Tasks section.",
+    "emptyOpen": "No open tasks. Well done.",
+    "emptyDone": "No completed tasks yet.",
+    "filters": {
+      "label": "Which tasks",
+      "mineOpen": "My open tasks",
+      "allOpen": "All open tasks",
+      "mineDone": "My completed",
+      "allDone": "All completed"
+    }
+  },
+  "requests": {
+    "title": "Data requests",
+    "subtitle": "Ask companies for their carbon footprint and ESG score, and see who has answered.",
+    "hint": "Send a new request from the company's page, on the Requests tab.",
+    "emptyAll": "You haven't sent any requests yet. Open a company and choose the Requests tab.",
+    "emptyFilter": "No requests in this view.",
+    "filters": {
+      "label": "Filter by status",
+      "all": "All",
+      "waiting": "Waiting for answer",
+      "review": "To review",
+      "rejected": "Sent back",
+      "done": "Closed"
+    },
+    "status": {
+      "sent": "Sent",
+      "opened": "Opened",
+      "in_progress": "In progress",
+      "submitted": "Answered",
+      "accepted": "Accepted",
+      "rejected": "Sent back",
+      "declined": "Declined",
+      "withdrawn": "Withdrawn",
+      "expired": "Expired"
+    },
+    "overdue": "Overdue",
+    "templates": {
+      "carbon_snapshot": "Carbon footprint and ESG score",
+      "vsme_basic": "VSME Basic Module"
+    },
+    "cardTitle": "{template} for {year}",
+    "sentBy": "Sent by {name} on {date}",
+    "receivedOn": "Received on {date}",
+    "dueOn": "Due: {date}",
+    "delivered": "The request is in the company's inbox on the platform (matched by ЕИК).",
+    "link": {
+      "intro": "Send this link to the company. They use it to add the request to their inbox."
+    },
+    "declinedReason": "Reason for declining:",
+    "yourReason": "Your reason for sending it back:",
+    "summary": {
+      "total": "Total emissions",
+      "scope1": "Scope 1",
+      "scope2": "Scope 2 (location-based)",
+      "scope3": "Scope 3",
+      "score": "ESG score",
+      "noScore": "No score",
+      "completeness": "Data completeness",
+      "year": "Year",
+      "validUntil": "Valid until",
+      "preliminary": "The score is preliminary: the company has filled in less than half of the data.",
+      "method": "Score under methodology {version}, calculated by the company itself, without external assurance.",
+      "methodLink": "How it is calculated",
+      "pdfBg": "ESG Passport (PDF, BG)",
+      "pdfEn": "ESG Passport (PDF, EN)",
+      "check": "Check code {code}",
+      "scoreValue": "{score} / 100 · {band}",
+      "scorePreliminary": "{score} / 100 · {band} (preliminary)"
+    },
+    "form": {
+      "template": "What you need",
+      "templateHint": "For now both kinds are answered with an ESG Passport.",
+      "year": "Reporting year",
+      "due": "Answer by",
+      "message": "Message to the company",
+      "messageHint": "Optional. For example, why you need the data.",
+      "send": "Send request",
+      "sent": "Request sent."
+    },
+    "decide": {
+      "withdraw": "Withdraw request",
+      "accept": "Accept answer",
+      "rejectOpen": "Send back for more",
+      "reason": "What is missing",
+      "reasonHint": "The company will see this text.",
+      "reject": "Send back to the company"
+    }
+  },
+  "inbox": {
+    "title": "Requests",
+    "subtitle": "Banks, partners and customers asking for your ESG data.",
+    "noEik": "Add your ЕИК to the company profile. Requests to you then arrive here automatically, without a link.",
+    "addEik": "Add ЕИК",
+    "listTitle": "Requests received",
+    "empty": "No requests yet. When a bank or partner asks for your data, you will see it here.",
+    "hint": "Nothing is shared until an owner or admin sends an answer.",
+    "detailTitle": "Request from {name}",
+    "back": "Back to requests",
+    "asked": "What is asked",
+    "templateInfo": {
+      "carbon_snapshot": "Your carbon footprint (Scope 1, 2 and 3) and ESG score for the year. Answered with an ESG Passport.",
+      "vsme_basic": "Data under the VSME Basic Module. For now it is answered with an ESG Passport; the full VSME report is coming."
+    },
+    "shared": {
+      "title": "What the requester will see",
+      "passport": "The ESG Passport you choose: company details, emissions by scope, main categories and the check code.",
+      "score": "The ESG score and data completeness for the same year, as they are when you send.",
+      "notShared": "Bank files, transactions, questionnaire answers and team details are not shared."
+    },
+    "rejected": {
+      "title": "The answer was sent back",
+      "hint": "Add the missing data, issue a new ESG Passport and send the answer again."
+    },
+    "declinedReason": "Reason for declining:",
+    "acceptedTitle": "Answer accepted",
+    "submittedTitle": "Answer sent",
+    "answer": {
+      "title": "Answer",
+      "start": "Start working on it",
+      "ownersOnly": "Only an owner or admin can send an answer or decline.",
+      "noPassport": "You have no valid ESG Passport. Issue one and come back here.",
+      "issuePassport": "Go to ESG Passport",
+      "passportOption": "{year}, version {version}, code {code}, valid until {date}",
+      "passport": "ESG Passport to share",
+      "passportHint": "The requester can download it and check it by its code.",
+      "otherYear": "You have no passport for {year}. You can send a passport for another year.",
+      "consent": "I agree that the requester may see the chosen ESG Passport and ESG score.",
+      "submit": "Send answer",
+      "declineOpen": "Decline the request",
+      "reason": "Reason",
+      "reasonHint": "The requester will see this text.",
+      "decline": "Decline"
+    }
+  },
+  "claim": {
+    "title": "ESG data request",
+    "notFound": "This link is not valid. Ask the requester for a new one.",
+    "intro": "{name} asks your company for: {template} for {year}.",
+    "whatHappens": "Add the request to your company's inbox. Nothing is shared until you send an answer.",
+    "claimed": "This request is already in a company's inbox. If it's yours, you'll find it under Requests.",
+    "openInbox": "Go to requests",
+    "closed": "This request is closed.",
+    "signIn": "Sign in or create an account to answer.",
+    "ownersOnly": "Only an owner or admin of the company can add the request.",
+    "noCompany": "Create a workspace for your company, then open this link again.",
+    "createCompany": "Create company",
+    "company": "Company",
+    "add": "Add to inbox",
+    "addTo": "Add to the inbox of {name}"
+  },
+  "share": {
+    "title": "Share by link",
+    "intro": "Send the passport to a bank, client or partner by link. They don't need an account. You see how often it was opened and can stop it at any time.",
+    "onlyAdmins": "Only owners and admins can share the passport.",
+    "planRequired": "Sharing by link is part of the Growth plan and the trial.",
+    "upgrade": "Go to subscription",
+    "noPassport": "You have no valid passport to share. Issue one above.",
+    "revoked": "The link is stopped. Anyone who opens it no longer sees the passport.",
+    "passportLine": "Passport {year}, version {version}, code {code}",
+    "revokedOn": "stopped on {date}",
+    "expiredOn": "expired on {date}",
+    "openUntil": "open until {date}",
+    "notOpened": "Not opened yet",
+    "views": "Opened {count, plural, one {# time} other {# times}}, last on {date}",
+    "state": {
+      "active": "Active",
+      "expired": "Expired",
+      "revoked": "Stopped"
+    },
+    "linkFor": "Link for {label}",
+    "revoke": "Stop link",
+    "form": {
+      "created": "Link created. Copy it from the list below.",
+      "label": "Who it's for",
+      "labelHint": "For example “DSK Bank, credit department”. Only your team sees this.",
+      "passport": "Passport",
+      "passportOption": "{year}, version {version}, code {code}, valid until {date}",
+      "expiry": "Link stays open for",
+      "expiryHint": "Never longer than the passport is valid.",
+      "days": "{count, plural, one {# day} other {# days}}",
+      "create": "Create link"
+    },
+    "public": {
+      "closedTitle": "This link is not active",
+      "closed": {
+        "revoked": "The company has stopped this link.",
+        "expired": "This link has expired.",
+        "unknown": "There is no such link. Check that it was copied in full."
+      },
+      "askAgain": "If you need the passport, ask the company for a new link.",
+      "title": "ESG Passport of {company}",
+      "intro": "The company sent you its ESG Passport. The link is open until {date}.",
+      "download": {
+        "bg": "Download PDF in Bulgarian",
+        "en": "Download PDF in English"
+      },
+      "checkAnytime": "You can also check the passport later by its code:",
+      "checkLink": "check page"
+    }
+  },
+  "vsmeReport": {
+    "title": "Sustainability report",
+    "short": "VSME report",
+    "standard": "Voluntary Standard for sustainability reporting (VSME), Basic Module",
+    "legal": "Commission Delegated Regulation (EU) 2026/1560, Annex I",
+    "company": "Company",
+    "eik": "UIC (ЕИК)",
+    "nace": "NACE",
+    "period": "Period",
+    "issued": "Issued",
+    "validUntil": "Valid until",
+    "versionLabel": "Version",
+    "contents": "Contents",
+    "section": "Section",
+    "answered": "Required questions",
+    "progress": "{done} of {required}",
+    "optionalOnly": "only if applicable",
+    "para": "para {para}",
+    "smallRelief": "The company has 10 or fewer employees, so the disclosures in B3, B6 and B7 are voluntary.",
+    "yesno": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "state": {
+      "notApplicable": "Not applicable",
+      "omitted": "Omitted by exception (Annex I, para 22)",
+      "notGiven": "Not given",
+      "reason": "Reason: {reason}"
+    },
+    "verify": {
+      "title": "Check this report",
+      "text": "Scan the code or open {url} and enter the code to see whether the report is valid.",
+      "code": "Verification code",
+      "hash": "Data fingerprint (SHA-256)"
+    },
+    "footprint": {
+      "title": "Annex: emissions calculation",
+      "intro": "The calculation behind the emissions in section B3, including Scope 3 for information.",
+      "scope2Market": "Scope 2 market-based (for information, not added to the total)",
+      "total": "Total (Scope 1, 2 location-based and 3)"
+    },
+    "disclaimer": {
+      "title": "Important",
+      "text": "This report was prepared by the company from data it provided, following the VSME standard and the GHG Protocol methodology, using the emission factors listed. It is not an audit or assurance engagement unless explicitly stated."
+    },
+    "xlsx": {
+      "verifyPage": "Verification page",
+      "catalogue": "Datapoint catalogue",
+      "sheets": {
+        "about": "Report",
+        "datapoints": "Datapoints",
+        "emissions": "Emissions"
+      },
+      "columns": {
+        "section": "Section",
+        "code": "Code",
+        "paragraph": "Paragraph",
+        "question": "Datapoint",
+        "rowKey": "Row key",
+        "row": "Row",
+        "columnKey": "Column key",
+        "column": "Column",
+        "value": "Value",
+        "text": "As printed",
+        "unit": "Unit",
+        "state": "State",
+        "reason": "Reason"
+      },
+      "states": {
+        "complete": "Complete",
+        "draft": "Incomplete",
+        "not_applicable": "Not applicable",
+        "omitted": "Omitted",
+        "empty": "No answer"
+      },
+      "emissions": {
+        "item": "Item",
+        "kg": "kg CO₂e"
+      }
+    }
+  },
+  "vsmePage": {
+    "title": "VSME report",
+    "description": "The full report under the Basic Module of the Voluntary Standard (VSME), sections B1–B11, as PDF and Excel. Each report is frozen when issued and has a verification code; a correction becomes a new version.",
+    "issued": "The report has been issued. Download it below.",
+    "revoked": "The report has been revoked.",
+    "errors": {
+      "not_ready": "The report can't be issued yet. Fix what is marked above.",
+      "failed": "The report could not be issued. Try again.",
+      "reason": "Write a reason of 3 to 500 characters.",
+      "revoke": "The report could not be revoked.",
+      "plan_required": "The VSME report is included in the Growth plan and in the trial.",
+      "approval_required": "The report is not approved, or the data changed after the approval. Send it for approval again."
+    },
+    "issue": {
+      "title": "Issue the report",
+      "year": "Year",
+      "show": "Show",
+      "language": "Report language",
+      "action": "Issue report for {year}",
+      "onlyAdmins": "Only owners, admins and approvers can issue a report.",
+      "planRequired": "The VSME report is included in the Growth plan and in the trial.",
+      "upgrade": "See plans",
+      "checks": {
+        "eik": "The company profile has a UIC (ЕИК)",
+        "questionnaire": "Every required question for {year} is answered"
+      },
+      "fix": {
+        "eik": "Add the UIC",
+        "questionnaire": "Go to the questionnaire"
+      },
+      "openSection": "{code} {title}: {done} of {required}",
+      "withCalculation": "The {year} emissions from the Carbon footprint page will be added as an annex to B3.",
+      "withoutCalculation": "There is no footprint calculation for {year}. Section B3 will show what was entered in the questionnaire."
+    },
+    "list": {
+      "title": "Issued reports",
+      "intro": "The Excel file has every datapoint on its own row, with its code from the standard, so a bank, buyer or accountant can load it into their own spreadsheets.",
+      "empty": "No report issued yet."
+    }
+  },
+  "plan": {
+    "title": "Action plan",
+    "subtitle": "Set a target for cutting your emissions and plan the steps to get there.",
+    "noFootprint": "Targets and estimates need a calculated footprint.",
+    "noFootprintLink": "Calculate your footprint",
+    "disclaimer": "The plan is your own self-declared commitment. It has not been checked by a third party, and the estimates are rough guides, not guarantees.",
+    "target": {
+      "title": "Reduction target",
+      "none": "No target yet.",
+      "new": "Set a target",
+      "askAdmin": "An owner or admin of the company can set the target.",
+      "scope": "Emissions covered",
+      "scopes": {
+        "s12": "Scope 1 and 2",
+        "s123": "Scope 1, 2 and 3"
+      },
+      "baseYear": "Base year",
+      "baseYearHint": "A year with a calculated footprint. Its emissions are the starting point.",
+      "targetYear": "Target year",
+      "reductionPct": "Reduction (%)",
+      "suggestion": "Suggested: {pct}% (4.2% of the base year for each year, a common 1.5°C-aligned pace).",
+      "useSuggestion": "Use the suggestion",
+      "note": "Note",
+      "noteHint": "Optional, for example how the target was agreed.",
+      "pathHelp": "The target is drawn as a straight line from the base year to the target year. Scope 2 is location-based.",
+      "save": "Save the target",
+      "headline": "−{pct} {scope} by {year} (base {base})",
+      "description": "Base year: {base}. Target: {target}.",
+      "methodology": "Actual = the latest footprint of each year. The line falls evenly from the base year to the target year. Scope 2 location-based.",
+      "year": "Year",
+      "actual": "Actual",
+      "line": "Target line",
+      "onTrack": "{year}: {actual}. The line allows {allowed}, so you are on track.",
+      "offTrack": "{year}: {actual}. The line allows {allowed}, so you are above the line.",
+      "noProgress": "Progress shows once you calculate a footprint for a year after the base year.",
+      "archive": "Retire this target"
+    },
+    "suggestions": {
+      "title": "What to do next",
+      "basis": "Ranked by estimated yearly saving, based on your {year} footprint.",
+      "noBasis": "Calculate your footprint to see estimated savings.",
+      "none": "All suggestions are already in your plan.",
+      "estimate": "≈ {value} a year",
+      "noEstimate": "No estimate",
+      "marketOnly": "Market-based Scope 2 only",
+      "add": "Add to plan",
+      "disclaimer": "Estimates use typical savings shares applied to your own emissions in the matching categories. They are rough and will be reviewed by experts. You can change any estimate."
+    },
+    "actions": {
+      "title": "Your actions",
+      "none": "No actions yet. Add one from the suggestions or write your own.",
+      "total": "Estimated savings of the actions in your plan: {value} a year",
+      "custom": "Add your own action",
+      "description": "Description",
+      "status": "Status",
+      "statuses": {
+        "planned": "Planned",
+        "in_progress": "In progress",
+        "done": "Done",
+        "dropped": "Dropped"
+      },
+      "owner": "Owner",
+      "noOwner": "No owner",
+      "noName": "No name",
+      "dueDate": "Due date",
+      "due": "due {date}",
+      "estimate": "Estimated saving (kg CO₂e a year)",
+      "estimateHint": "Leave empty if you don't know.",
+      "cost": "Cost",
+      "noCost": "Not set",
+      "costs": {
+        "low": "Low cost",
+        "medium": "Medium cost",
+        "high": "High cost"
+      },
+      "scope": "Scope",
+      "noScope": "Not set",
+      "scopeN": "Scope {scope}",
+      "save": "Save",
+      "add": "Add the action",
+      "saved": "Saved.",
+      "delete": "Delete the action",
+      "readOnly": "You can view the plan. Ask an owner or admin for access to edit it.",
+      "name": "Title"
+    },
+    "library": {
+      "green_tariff": {
+        "title": "Switch to a renewable electricity tariff",
+        "description": "Buy electricity with guarantees of origin. This lowers market-based Scope 2; the location-based figure stays the same."
+      },
+      "led_retrofit": {
+        "title": "Replace lighting with LED",
+        "description": "Swap fluorescent and halogen lamps for LED, and add sensors where rooms are often empty."
+      },
+      "solar_pv": {
+        "title": "Install solar panels",
+        "description": "Produce part of your own electricity on your roof or site."
+      },
+      "eco_driving": {
+        "title": "Eco-driving training",
+        "description": "Train drivers in smooth driving, correct tyre pressure and less idling."
+      },
+      "ev_hybrid": {
+        "title": "Electric or hybrid vehicles",
+        "description": "Replace fuel vehicles with electric or hybrid ones when they are due for renewal."
+      },
+      "heat_pump": {
+        "title": "Heat pump",
+        "description": "Replace a gas or fuel boiler with a heat pump."
+      },
+      "rail_freight": {
+        "title": "Rail instead of road freight",
+        "description": "Move part of your long-distance freight from trucks to rail or combined transport."
+      },
+      "fewer_flights": {
+        "title": "Fewer business flights",
+        "description": "Use video calls or the train instead of short flights."
+      },
+      "waste_separation": {
+        "title": "Waste separation contract",
+        "description": "Separate paper, plastic and glass with a licensed collector so less goes to landfill."
+      },
+      "remote_work": {
+        "title": "Remote work policy",
+        "description": "Allow working from home some days to cut commuting. Commuting is not in your footprint yet, so there is no estimate."
+      }
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "What happened in your company, and reminders before something runs out.",
+    "none": "No notifications yet.",
+    "unread": "{count, plural, =0 {No unread notifications} one {# unread} other {# unread}}",
+    "bell": "Notifications",
+    "bellUnread": "Notifications, {count} unread",
+    "markAllRead": "Mark all as read",
+    "markRead": "Mark as read",
+    "open": "Open",
+    "new": "New",
+    "settings": {
+      "title": "Email notifications",
+      "description": "For {organization}. Notifications always appear here in the app.",
+      "instant": "Email me each notification",
+      "daily": "One summary email a day",
+      "off": "No emails",
+      "save": "Save",
+      "saved": "Saved."
+    },
+    "kinds": {
+      "share_link_viewed": {
+        "title": "Your shared passport was opened",
+        "body": "The link for „{label}“ was opened on {date}."
+      },
+      "report_issued": {
+        "title": "{kind, select, vsme {A new VSME report was issued} other {A new ESG Passport was issued}}",
+        "body": "{kind, select, vsme {VSME report} other {ESG Passport}} for {year}, version {version}, verification code {code}."
+      },
+      "passport_expiring": {
+        "title": "{days, plural, =0 {Your ESG Passport expires today} one {Your ESG Passport expires in # day} other {Your ESG Passport expires in # days}}",
+        "body": "The passport for {year} is valid until {date}. Issue a new one so your shared links keep showing a valid document."
+      },
+      "passport_expired": {
+        "title": "Your ESG Passport has expired",
+        "body": "The passport for {year} was valid until {date}. Issue a new one when your data is up to date."
+      },
+      "trial_ending": {
+        "title": "Your trial ends on {date}",
+        "body": "Choose a plan to keep importing data and issuing passports. Your data stays either way."
+      },
+      "action_due": {
+        "title": "Action due soon: {title}",
+        "body": "Due on {date}. Update its status in the action plan."
+      },
+      "action_overdue": {
+        "title": "Action overdue: {title}",
+        "body": "It was due on {date}. Update its status or set a new date."
+      },
+      "data_stale": {
+        "title": "No new bank statements for 45 days",
+        "body": "The last upload was on {date}. Upload recent statements so your footprint stays current."
+      },
+      "approval_requested": {
+        "title": "{kind, select, vsme {VSME report} other {ESG Passport}} for {year} is waiting for your approval",
+        "body": "A colleague prepared it and asks you to check it before it is issued."
+      },
+      "approval_decided": {
+        "title": "{approved, select, yes {Approved: {kind, select, vsme {VSME report} other {ESG Passport}} for {year}} other {Sent back: {kind, select, vsme {VSME report} other {ESG Passport}} for {year}}}",
+        "body": "{approved, select, yes {It can now be issued.} other {Fix what was asked and send it for approval again.}}"
+      },
+      "support_access_requested": {
+        "title": "Support asks for access to your data",
+        "body": "{name}: “{reason}”. Allow or decline it on the Team page."
+      },
+      "break_glass_opened": {
+        "title": "Emergency access to your data was opened",
+        "body": "{name} got read-only access for 24 hours after a second person on our team approved it. Reason: “{reason}”."
+      }
+    },
+    "note": "Note: „{note}“"
+  },
+  "emails": {
+    "greeting": "Hello,",
+    "notification": {
+      "subject": "{count} new notifications from {organization}",
+      "digestSubject": "Your daily summary for {organization}: {count, plural, one {# notification} other {# notifications}}",
+      "intro": "Here is what happened in {organization}:",
+      "digestIntro": "Here is your summary for the last day in {organization}:",
+      "cta": "Open ESG CRM",
+      "footer": "You get this email because you are a member of {organization} in ESG CRM.",
+      "settings": "Change email settings"
+    },
+    "invite": {
+      "subject": "{inviter} invites you to {organization} in ESG CRM",
+      "body": "{inviter} invites you to join {organization} in ESG CRM as {role}.",
+      "someone": "A colleague",
+      "validity": "The invitation works for 14 days and only once.",
+      "cta": "Accept the invitation",
+      "linkText": "If the button doesn't work, copy this link into your browser:",
+      "ignore": "If you weren't expecting this invitation, you can ignore this email."
+    }
+  },
+  "approvals": {
+    "title": "Approval for {year}",
+    "intro": "A second person checks the report before it is issued. The approval covers the data as it was when the request was sent.",
+    "someone": "a colleague",
+    "requestedBy": "Sent by",
+    "byOn": "{name}, {date}",
+    "requestNote": "Note",
+    "decidedBy": "Decided by",
+    "decisionNote": "Comment",
+    "waitingOthers": "You sent it, so someone else needs to approve it.",
+    "withdraw": "Withdraw request",
+    "state": {
+      "none": "Not sent",
+      "pending": "Waiting for approval",
+      "approved": "Approved",
+      "rejected": "Sent back",
+      "changed": "Data changed"
+    },
+    "explain": {
+      "none": "Send the report for approval when the data is ready.",
+      "pending": "An owner, admin or approver needs to check it.",
+      "approved": "The report can be issued with this data.",
+      "rejected": "The report was sent back. Fix what was asked and send it again.",
+      "changed": "The data changed after the request, so the approval no longer applies. Send it again."
+    },
+    "outcome": {
+      "requested": "Sent for approval.",
+      "approved": "Approved. The report can now be issued.",
+      "rejected": "Sent back with a comment.",
+      "withdrawn": "Request withdrawn."
+    },
+    "errors": {
+      "own": "You can't approve a request you sent yourself.",
+      "closed": "This request was already decided or withdrawn.",
+      "reason": "Write what needs fixing (at least 3 characters).",
+      "notAllowed": "You don't have permission for this.",
+      "notReady": "The report is not ready to send yet. Check the list above.",
+      "failed": "Something went wrong. Please try again."
+    },
+    "decide": {
+      "note": "Comment",
+      "hint": "Required if you send it back.",
+      "approve": "Approve",
+      "reject": "Send back"
+    },
+    "request": {
+      "note": "Note for the approver (optional)",
+      "hint": "For example, what changed since last year.",
+      "action": "Send for approval",
+      "again": "Send for approval again"
+    }
+  },
+  "staff": {
+    "brand": "ESG CRM · Support",
+    "toApp": "To the app",
+    "nav": {
+      "companies": "Companies",
+      "team": "Platform team",
+      "log": "Log",
+      "feedback": "Feedback"
+    },
+    "roles": {
+      "platform_owner": "Platform owner",
+      "platform_admin": "Platform admin",
+      "support_agent": "Support agent",
+      "data_steward": "Data steward",
+      "support_readonly": "Support (read-only)"
+    },
+    "roleHelp": {
+      "platform_owner": "Everything, plus managing the platform team.",
+      "platform_admin": "Suspends and restores companies, approves emergency access, sees the log.",
+      "support_agent": "Sees the company list and account facts, writes notes, asks customers for access.",
+      "data_steward": "Prepares factor sets and categories. No access to companies.",
+      "support_readonly": "Only views the company list and account facts."
+    },
+    "companies": {
+      "title": "Companies",
+      "description": "All companies on the platform. Only account facts are shown here, no ESG data.",
+      "steward": "Your role has no access to companies. Factor sets and categories are updated as described in packages/factors/UPDATING.md.",
+      "search": "Search",
+      "searchHint": "Name or UIC",
+      "find": "Search",
+      "none": "No companies found.",
+      "name": "Company",
+      "eik": "UIC",
+      "members": "Members",
+      "plan": "Plan",
+      "lastImport": "Last upload",
+      "created": "Created"
+    },
+    "org": {
+      "back": "← All companies",
+      "facts": "UIC {eik} · {type} · created on {date}",
+      "suspendedOn": "Suspended on {date}. Reason: {reason}",
+      "suspendedBadge": "Suspended",
+      "account": "Account",
+      "plan": "Plan: {plan}, status: {status}, until {date}",
+      "noPlan": "No subscription.",
+      "members": "Members",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "since": "Since",
+      "invitations": "Pending invitations",
+      "none": "None.",
+      "invitation": "{email} as {role}, valid until {date}",
+      "imports": "Recent uploads",
+      "import": "{file}: {status}, {imported} of {total} rows, {errors} errors ({date})"
+    },
+    "access": {
+      "title": "Access to data",
+      "intro": "A company's data is not visible without consent. Ask for access with a reason: an owner or admin of the company decides on 15, 30 or 60 minutes. Access is read-only and recorded in both logs.",
+      "youHave": "You have read-only access until {time}.",
+      "open": "Open the company",
+      "end": "End",
+      "reason": "Reason",
+      "reasonHint": "At least 10 characters. The customer sees it.",
+      "request": "Ask for access",
+      "waiting": "Your request is waiting for the company's decision.",
+      "glassWaiting": "{name} asks for emergency access: “{reason}”",
+      "glassApprove": "Approve emergency access",
+      "history": "Access history",
+      "when": "When",
+      "who": "Who",
+      "kind": "Kind",
+      "state": "State",
+      "kinds": {
+        "consent": "With consent",
+        "break_glass": "Emergency"
+      },
+      "states": {
+        "requested": "Waiting",
+        "active": "Active",
+        "declined": "Declined",
+        "ended": "Ended"
+      },
+      "until": "until {time}",
+      "glassTitle": "Emergency access without consent",
+      "glassIntro": "Only for emergencies (for example a report of abuse). Another platform owner or admin must approve it. Access lasts 24 hours, is read-only, and the company's owners are notified.",
+      "glassRequest": "Ask for emergency access"
+    },
+    "notes": {
+      "title": "Internal notes",
+      "intro": "Seen only by the platform team, never by the customer.",
+      "new": "New note",
+      "add": "Add note",
+      "none": "No notes."
+    },
+    "suspend": {
+      "title": "Suspend the company",
+      "intro": "A suspended company can view and download its data but can't change it or issue reports. The data stays.",
+      "restore": "Restore",
+      "reason": "Reason",
+      "action": "Suspend the company"
+    },
+    "done": {
+      "note": "Note added.",
+      "suspended": "Company suspended.",
+      "restored": "Company restored.",
+      "requested": "Request sent to the company's owners and admins.",
+      "breakGlassRequested": "The emergency access request is waiting for a second person's approval.",
+      "breakGlassApproved": "Emergency access approved.",
+      "ended": "Access ended.",
+      "saved": "Role saved.",
+      "removed": "Role removed."
+    },
+    "errors": {
+      "not_allowed": "You don't have permission for this.",
+      "reason_required": "Write a reason (at least 10 characters).",
+      "access_open": "You already have an open request or access.",
+      "access_closed": "The request is already decided, expired or ended.",
+      "approval_own_request": "You can't approve your own request.",
+      "not_found": "Not found.",
+      "failed": "Something went wrong. Please try again.",
+      "user_not_found": "No user with this email. The person needs to sign up first.",
+      "last_platform_owner": "The platform needs at least one owner."
+    },
+    "team": {
+      "title": "Platform team",
+      "description": "People on our team and their roles. Customers never get these roles.",
+      "list": "Members",
+      "remove": "Remove",
+      "add": "Add or change a role",
+      "addIntro": "The person must already have an ESG CRM account.",
+      "email": "Email",
+      "role": "Role",
+      "save": "Save"
+    },
+    "log": {
+      "title": "Team log",
+      "description": "Everything the platform team does. Entries can't be changed.",
+      "none": "No entries.",
+      "when": "When",
+      "who": "Who",
+      "what": "What",
+      "company": "Company",
+      "system": "System",
+      "actions": {
+        "org_viewed": "Opened the company's account",
+        "note_added": "Added a note",
+        "org_suspended": "Suspended the company: {reason}",
+        "org_restored": "Restored the company",
+        "access_requested": "Asked for access",
+        "access_granted": "Got access for {minutes} minutes",
+        "access_declined": "Access declined",
+        "access_ended": "Access ended",
+        "break_glass_requested": "Asked for emergency access: {reason}",
+        "break_glass_approved": "Approved emergency access",
+        "staff_role_set": "Gave {person} the role {to}",
+        "staff_removed": "Removed the role of {person}",
+        "feedback_handled": "Marked feedback as reviewed",
+        "feedback_reopened": "Reopened feedback"
+      }
+    },
+    "feedback": {
+      "title": "Feedback",
+      "description": "Messages from the pilot companies. Mark them reviewed after you answer.",
+      "showAll": "Show all",
+      "showOpen": "Show only open",
+      "noneAll": "No feedback yet.",
+      "noneOpen": "No open messages.",
+      "rating": "Rating {value} of 5",
+      "handledAt": "Reviewed on {time}",
+      "from": "From {person} ({email}), {organization}",
+      "openCompany": "Open the company",
+      "markHandled": "Mark as reviewed",
+      "reopen": "Reopen",
+      "done": {
+        "handled": "Marked as reviewed.",
+        "reopened": "Reopened."
+      },
+      "errors": {
+        "not_allowed": "You are not allowed to do this.",
+        "not_found": "Message not found.",
+        "failed": "The action failed. Please try again."
+      }
+    }
+  },
+  "legal": {
+    "pages": {
+      "terms": "Terms of service",
+      "privacy": "Privacy notice",
+      "dpa": "Data processing agreement",
+      "subprocessors": "Sub-processors"
+    },
+    "methodology": "Score methodology",
+    "footerLabel": "Legal information",
+    "version": "Version {version}",
+    "draftNotice": "Draft. This text has not been reviewed by a lawyer yet and may change before the platform launches.",
+    "acceptTerms": "I accept the <terms>Terms of service</terms> and have read the <privacy>Privacy notice</privacy>.",
+    "acceptDpa": "As the company's owner, I accept the <dpa>Data processing agreement</dpa> on its behalf.",
+    "accept": {
+      "title": "Before you continue",
+      "intro": "We have updated the platform's legal terms. Please review and accept them to continue.",
+      "introOwner": "Please review and accept the terms, including the data processing agreement for \"{organization}\".",
+      "submit": "Accept and continue"
+    }
+  },
+  "feedback": {
+    "title": "Feedback",
+    "subtitle": "Tell us what does not work, what you miss or what you like. We read every message.",
+    "kind": "What is it about",
+    "kinds": {
+      "problem": "Problem",
+      "idea": "Idea",
+      "question": "Question",
+      "praise": "Praise"
+    },
+    "message": "Message",
+    "messageHint": "Do not write passwords or account numbers.",
+    "page": "Page (optional)",
+    "pageHint": "For example \"Footprint\" or the page address.",
+    "rating": "How useful is the platform for you? (optional)",
+    "ratingNone": "No rating",
+    "ratingValue": "{value} of 5",
+    "send": "Send",
+    "thanks": "Thank you! We received your message.",
+    "mine": "Your messages",
+    "none": "You have not sent any messages yet.",
+    "status": {
+      "open": "Received",
+      "handled": "Reviewed"
+    }
+  }
+}

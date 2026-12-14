@@ -1,0 +1,80 @@
+{
+  "transactions": [
+    {
+      "row": 1,
+      "bookedAt": "2026-05-03",
+      "amount": "250.4",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "250.4",
+      "description": "Фактура 2002 гориво",
+      "counterpartyName": "Транс Гориво ЕООД",
+      "counterpartyIban": "BG18RZBB91550123456789",
+      "reference": null,
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 2,
+      "bookedAt": "2026-05-05",
+      "amount": "5000",
+      "direction": "in",
+      "currency": "EUR",
+      "amountEur": "5000",
+      "description": "Плащане фактура 88",
+      "counterpartyName": "Пример Търговия ООД",
+      "counterpartyIban": null,
+      "reference": "INV-88",
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 3,
+      "bookedAt": "2026-05-25",
+      "amount": "1000",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "1000",
+      "description": "Заплата май",
+      "counterpartyName": "Служител А",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 3,
+      "bookedAt": "2026-05-25",
+      "amount": "800",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "800",
+      "description": "Заплата май",
+      "counterpartyName": "Служител Б",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 4,
+      "bookedAt": "2026-05-06",
+      "amount": "250.4",
+      "direction": "in",
+      "currency": "EUR",
+      "amountEur": "250.4",
+      "description": "Сторно REF-0001",
+      "counterpartyName": null,
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": "BG80BNBG96611020345678"
+    }
+  ],
+  "errors": [
+    {
+      "row": 5,
+      "reason": "direction_unknown",
+      "raw": "{\"Amt\":{\"#text\":\"12.00\",\"@Ccy\":\"EUR\"},\"CdtDbtInd\":\"XXXX\",\"BookgDt\":{\"Dt\":\"2026-05-07\"}}"
+    }
+  ],
+  "total": 6,
+  "accounts": [
+    "BG80BNBG96611020345678"
+  ]
+}

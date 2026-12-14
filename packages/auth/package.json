@@ -1,0 +1,15 @@
+{
+  "name": "@esg/auth",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Roles and permissions, mirrored by the database's row-level security",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  }
+}

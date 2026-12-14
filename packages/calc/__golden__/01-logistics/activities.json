@@ -1,0 +1,63 @@
+{
+  "company": "Example Logistics Ltd (fictional)",
+  "region": "BG",
+  "gwpBasis": "AR6",
+  "activities": [
+    {
+      "id": "A1",
+      "category": "fuel.diesel",
+      "quantity": "48000",
+      "unit": "l",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31"
+    },
+    {
+      "id": "A2",
+      "category": "fuel.petrol",
+      "quantity": "6500",
+      "unit": "l",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31"
+    },
+    {
+      "id": "A3",
+      "category": "heat.natural_gas",
+      "quantity": "85000",
+      "unit": "kWh_gcv",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31"
+    },
+    {
+      "id": "A4",
+      "category": "heat.wood",
+      "quantity": "2000",
+      "unit": "kg",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31"
+    },
+    {
+      "id": "A5",
+      "category": "electricity.grid",
+      "quantity": "120000",
+      "unit": "kWh",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31"
+    },
+    {
+      "id": "A6",
+      "category": "fuel.lpg_vehicle",
+      "quantity": "900",
+      "unit": "l",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31"
+    },
+    {
+      "id": "A7",
+      "category": "travel.air",
+      "quantity": "3",
+      "unit": "trips",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31"
+    }
+  ]
+}

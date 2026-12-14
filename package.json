@@ -1,0 +1,41 @@
+{
+  "name": "esg-crm",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test && vitest run --config vitest.config.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:start": "pnpm dlx supabase@2 start",
+    "db:stop": "pnpm dlx supabase@2 stop",
+    "db:generate": "pnpm --filter @esg/db db:generate",
+    "db:migrate": "pnpm --filter @esg/db db:migrate",
+    "db:seed": "pnpm --filter @esg/db db:seed",
+    "db:lock": "pnpm --filter @esg/db db:lock",
+    "db:check": "pnpm --filter @esg/db db:check",
+    "staff:role": "pnpm --filter @esg/db staff:role",
+    "storybook": "pnpm --filter @esg/ui storybook",
+    "build-storybook": "pnpm --filter @esg/ui build-storybook",
+    "i18n:check": "pnpm --filter @esg/i18n i18n:check",
+    "factors:lock": "pnpm --filter @esg/factors factors:lock",
+    "factors:check": "pnpm --filter @esg/factors factors:check",
+    "factors:due": "pnpm --filter @esg/factors --silent factors:due",
+    "launch:check": "pnpm --filter @esg/web launch:check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "eslint": "^10.0.0",
+    "prettier": "^3.6.0",
+    "turbo": "^2.11.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.0"
+  }
+}

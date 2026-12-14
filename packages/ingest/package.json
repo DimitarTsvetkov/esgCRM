@@ -1,0 +1,26 @@
+{
+  "name": "@esg/ingest",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Bank statement imports: CSV/XLSX with a column mapper, CAMT.053 (MT940 and accounting exports later)",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/server.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "fast-xml-parser": "^5.12.1",
+    "papaparse": "^5.7.1",
+    "read-excel-file": "^9.3.26"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/papaparse": "^5.5.2"
+  }
+}

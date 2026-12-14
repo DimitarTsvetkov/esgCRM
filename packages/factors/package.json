@@ -1,0 +1,26 @@
+{
+  "name": "@esg/factors",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Emission factor datasets, loaders and versioning",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./taxonomy": "./src/taxonomy.ts"
+  },
+  "scripts": {
+    "lint": "eslint . && tsx scripts/lock.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "factors:lock": "tsx scripts/lock.ts --lock",
+    "factors:check": "tsx scripts/lock.ts",
+    "factors:due": "tsx scripts/due.ts"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15"
+  }
+}

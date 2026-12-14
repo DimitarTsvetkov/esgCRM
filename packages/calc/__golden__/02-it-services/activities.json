@@ -1,0 +1,145 @@
+{
+  "company": "Example Software Ltd (fictional)",
+  "region": "BG",
+  "gwpBasis": "AR6",
+  "vatRegistered": true,
+  "activities": [
+    {
+      "id": "A1",
+      "category": "electricity.grid",
+      "quantity": "18000",
+      "unit": "kWh",
+      "periodFrom": "2025-01-01",
+      "periodTo": "2025-12-31",
+      "transactionId": "T10"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "T1",
+      "category": "services.it_cloud",
+      "amountEur": "2400",
+      "bookedAt": "2025-01-31",
+      "direction": "out",
+      "excluded": false,
+      "description": "Cloud hosting, yearly"
+    },
+    {
+      "id": "T2",
+      "category": "goods.it_hardware",
+      "amountEur": "6000",
+      "bookedAt": "2025-02-14",
+      "direction": "out",
+      "excluded": false,
+      "description": "Laptops (5)"
+    },
+    {
+      "id": "T3",
+      "category": "rent.premises",
+      "amountEur": "14400",
+      "bookedAt": "2025-03-31",
+      "direction": "out",
+      "excluded": false,
+      "description": "Office rent, 12 months"
+    },
+    {
+      "id": "T4",
+      "category": "services.professional",
+      "amountEur": "3600",
+      "bookedAt": "2025-04-30",
+      "direction": "out",
+      "excluded": false,
+      "description": "Accounting services"
+    },
+    {
+      "id": "T5",
+      "category": "travel.air",
+      "amountEur": "1850",
+      "bookedAt": "2025-05-12",
+      "direction": "out",
+      "excluded": false,
+      "description": "Flights Sofia - Berlin"
+    },
+    {
+      "id": "T6",
+      "category": "travel.hotel",
+      "amountEur": "1090",
+      "bookedAt": "2025-05-13",
+      "direction": "out",
+      "excluded": false,
+      "description": "Hotel, Berlin"
+    },
+    {
+      "id": "T7",
+      "category": "services.telecom",
+      "amountEur": "960",
+      "bookedAt": "2025-06-30",
+      "direction": "out",
+      "excluded": false,
+      "description": "Mobile and internet"
+    },
+    {
+      "id": "T8",
+      "category": "freight.road",
+      "amountEur": "240",
+      "bookedAt": "2025-07-15",
+      "direction": "out",
+      "excluded": false,
+      "description": "Courier"
+    },
+    {
+      "id": "T9",
+      "category": "insurance_finance",
+      "amountEur": "180",
+      "bookedAt": "2025-12-31",
+      "direction": "out",
+      "excluded": false,
+      "description": "Bank fees"
+    },
+    {
+      "id": "T10",
+      "category": "electricity.grid",
+      "amountEur": "3960",
+      "bookedAt": "2025-12-31",
+      "direction": "out",
+      "excluded": false,
+      "description": "Electricity bills (quantity in A1)"
+    },
+    {
+      "id": "T11",
+      "category": "fuel.diesel",
+      "amountEur": "900",
+      "bookedAt": "2025-08-20",
+      "direction": "out",
+      "excluded": false,
+      "description": "Diesel, fuel card (no litres yet)"
+    },
+    {
+      "id": "T12",
+      "category": "excluded.payroll",
+      "amountEur": "42000",
+      "bookedAt": "2025-12-31",
+      "direction": "out",
+      "excluded": true,
+      "description": "Salaries"
+    },
+    {
+      "id": "T13",
+      "category": "unknown",
+      "amountEur": "700",
+      "bookedAt": "2025-09-05",
+      "direction": "out",
+      "excluded": false,
+      "description": "Unclear payment"
+    },
+    {
+      "id": "T14",
+      "category": "goods.raw_materials",
+      "amountEur": "500",
+      "bookedAt": "2025-10-10",
+      "direction": "out",
+      "excluded": false,
+      "description": "Materials"
+    }
+  ]
+}

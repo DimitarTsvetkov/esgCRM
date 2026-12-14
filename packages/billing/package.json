@@ -1,0 +1,25 @@
+{
+  "name": "@esg/billing",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Plans, trial and limits, Stripe subscriptions and the app's own Bulgarian invoices",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./stripe": "./src/stripe.ts",
+    "./webhook": "./src/webhook.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "billing:setup": "tsx scripts/setup-stripe.ts"
+  },
+  "dependencies": {
+    "stripe": "23.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15"
+  }
+}

@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@esg/ui/tokens.css";
+
+/* Let Tailwind see the classes used inside the shared UI package. */
+@source "../../../../packages/ui/src";

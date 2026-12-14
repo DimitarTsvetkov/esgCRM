@@ -1,0 +1,39 @@
+{
+  "description": "Hand-calculated in workings.csv (Python decimal, independent of the engine). Spend: VAT out per \u0417\u0414\u0414\u0421 rates, BG HICP 2019/2025, EXIOBASE 3.8.2 BG factors.",
+  "lineCount": 11,
+  "unfactoredCount": 3,
+  "totals": {
+    "scope1Kg": "0",
+    "scope2LocationKg": "3510",
+    "scope2MarketKg": "6692.58",
+    "scope3Kg": "8147.568706",
+    "totalKg": "11657.568706"
+  },
+  "lines": {
+    "T1": "292.947887",
+    "T2": "3291.351771",
+    "T3": "2241.578496",
+    "T4": "741.280237",
+    "T5": "1225.956515",
+    "T6": "187.756012",
+    "T7": "67.767693",
+    "T8": "78.649077",
+    "T9": "20.281018",
+    "A1:location": "3510",
+    "A1:market": "6692.58"
+  },
+  "unfactored": [
+    {
+      "sourceId": "T11",
+      "reason": "needs_quantity"
+    },
+    {
+      "sourceId": "T13",
+      "reason": "uncategorised"
+    },
+    {
+      "sourceId": "T14",
+      "reason": "unfactored"
+    }
+  ]
+}

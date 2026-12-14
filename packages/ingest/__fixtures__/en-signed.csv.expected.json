@@ -1,0 +1,87 @@
+{
+  "signature": "date|description|counterparty|amount|currency|balance",
+  "guess": {
+    "headerRow": 0,
+    "columnMap": {
+      "date": 0,
+      "amountMode": "signed",
+      "amount": 3,
+      "currency": 4,
+      "counterparty": 2,
+      "description": [
+        1
+      ]
+    },
+    "dateFormat": "yyyy-MM-dd",
+    "decimalSep": ".",
+    "defaultCurrency": "EUR"
+  },
+  "account": null,
+  "transactions": [
+    {
+      "row": 2,
+      "bookedAt": "2026-04-01",
+      "amount": "1500",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "1500",
+      "description": "Office rent April",
+      "counterpartyName": "Example Properties Ltd",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": null
+    },
+    {
+      "row": 3,
+      "bookedAt": "2026-04-03",
+      "amount": "2340.1",
+      "direction": "in",
+      "currency": "EUR",
+      "amountEur": "2340.1",
+      "description": "Client payment INV-2026-014",
+      "counterpartyName": "Sample Client GmbH",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": null
+    },
+    {
+      "row": 4,
+      "bookedAt": "2026-04-07",
+      "amount": "89.99",
+      "direction": "out",
+      "currency": "USD",
+      "amountEur": null,
+      "description": "Cloud hosting",
+      "counterpartyName": "Example Cloud Inc",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": null
+    },
+    {
+      "row": 5,
+      "bookedAt": "2026-04-09",
+      "amount": "48.9",
+      "direction": "out",
+      "currency": "BGN",
+      "amountEur": "25.002173",
+      "description": "Courier",
+      "counterpartyName": "Бърза Доставка ООД",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": null
+    }
+  ],
+  "errors": [
+    {
+      "row": 6,
+      "reason": "date_invalid",
+      "raw": "2026-04-31 | Broken date | Nobody | -1.00 | EUR | 12,200.21"
+    },
+    {
+      "row": 7,
+      "reason": "amount_missing",
+      "raw": "2026-04-12 | Missing amount | Nobody |  | EUR | 12,200.21"
+    }
+  ],
+  "total": 6
+}

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Invented sample statement for tests. No real account, company or person. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+  <BkToCstmrStmt>
+    <GrpHdr><MsgId>STMT-TEST-1</MsgId><CreDtTm>2026-06-01T08:00:00</CreDtTm></GrpHdr>
+    <Stmt>
+      <Id>STMT-2026-05</Id>
+      <Acct><Id><IBAN>BG80BNBG96611020345678</IBAN></Id><Ccy>EUR</Ccy></Acct>
+      <Ntry>
+        <Amt Ccy="EUR">250.40</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-05-03</Dt></BookgDt>
+        <ValDt><Dt>2026-05-03</Dt></ValDt>
+        <AcctSvcrRef>REF-0001</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+          <RltdPties>
+            <Cdtr><Pty><Nm>Транс Гориво ЕООД</Nm></Pty></Cdtr>
+            <CdtrAcct><Id><IBAN>BG18RZBB91550123456789</IBAN></Id></CdtrAcct>
+          </RltdPties>
+          <RmtInf><Ustrd>Фактура 2002 гориво</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="EUR">5000.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <BookgDt><DtTm>2026-05-05T10:15:00</DtTm></BookgDt>
+        <NtryDtls><TxDtls>
+          <Refs><EndToEndId>INV-88</EndToEndId></Refs>
+          <RltdPties><Dbtr><Nm>Пример Търговия ООД</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>Плащане фактура 88</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="EUR">1800.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <BookgDt><Dt>2026-05-25</Dt></BookgDt>
+        <AddtlNtryInf>Заплати май</AddtlNtryInf>
+        <NtryDtls>
+          <TxDtls><Amt Ccy="EUR">1000.00</Amt><RltdPties><Cdtr><Nm>Служител А</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Заплата май</Ustrd></RmtInf></TxDtls>
+          <TxDtls><Amt Ccy="EUR">800.00</Amt><RltdPties><Cdtr><Nm>Служител Б</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Заплата май</Ustrd></RmtInf></TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="EUR">250.40</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <RvslInd>true</RvslInd>
+        <BookgDt><Dt>2026-05-06</Dt></BookgDt>
+        <AddtlNtryInf>Сторно REF-0001</AddtlNtryInf>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="EUR">12.00</Amt>
+        <CdtDbtInd>XXXX</CdtDbtInd>
+        <BookgDt><Dt>2026-05-07</Dt></BookgDt>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

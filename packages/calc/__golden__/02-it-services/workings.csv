@@ -1,0 +1,12 @@
+id,description,category,s3_category,paid_eur,vat_rate_pct,net_eur,hicp_2019_over_2025_bg,eur_2019_prices,exiobase_product,kg_co2e_per_eur_bg,kg_co2e
+T1,"Cloud hosting, yearly",services.it_cloud,1,2400,20,2000.000000,104.99/142.5,1473.543860,p72,0.198805,292.947887
+T2,Laptops (5),goods.it_hardware,2,6000,20,5000.000000,104.99/142.5,3683.859649,p30,0.893452,3291.351771
+T3,"Office rent, 12 months",rent.premises,8,14400,not taken out,14400.000000,104.99/142.5,10609.515789,p70,0.21128,2241.578496
+T4,Accounting services,services.professional,1,3600,20,3000.000000,104.99/142.5,2210.315789,p74,0.335373,741.280237
+T5,Flights Sofia - Berlin,travel.air,6,1850,not taken out,1850.000000,104.99/142.5,1363.028070,p62,0.899436,1225.956515
+T6,"Hotel, Berlin",travel.hotel,6,1090,9,1000.000000,104.99/142.5,736.771930,p55,0.254836,187.756012
+T7,Mobile and internet,services.telecom,1,960,20,800.000000,104.99/142.5,589.417544,p64,0.114974,67.767693
+T8,Courier,freight.road,4,240,20,200.000000,104.99/142.5,147.354386,p60.2,0.533741,78.649077
+T9,Bank fees,insurance_finance,1,180,0,180.000000,104.99/142.5,132.618947,p65,0.152927,20.281018
+A1,"Electricity 18,000 kWh, location-based",electricity.grid,,,,,,,EEA 2025 BG 195 g/kWh,,3510
+A1,"Electricity 18,000 kWh, market-based",electricity.grid,,,,,,,AIB 2025 BG 371.81 g/kWh (CO2),,6692.58

@@ -1,0 +1,70 @@
+{
+  "signature": "дата|сума|д/к|валута|описание|контрагент",
+  "guess": {
+    "headerRow": 2,
+    "columnMap": {
+      "date": 0,
+      "amountMode": "indicator",
+      "amount": 1,
+      "indicator": 2,
+      "currency": 3,
+      "counterparty": 5,
+      "description": [
+        4
+      ]
+    },
+    "dateFormat": "yyyy-MM-dd",
+    "decimalSep": ".",
+    "defaultCurrency": "EUR"
+  },
+  "account": null,
+  "transactions": [
+    {
+      "row": 4,
+      "bookedAt": "2026-05-04",
+      "amount": "640.25",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "640.25",
+      "description": "Гориво карта май",
+      "counterpartyName": "Петрол Пример АД",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": null
+    },
+    {
+      "row": 5,
+      "bookedAt": "2026-05-06",
+      "amount": "1200",
+      "direction": "in",
+      "currency": "EUR",
+      "amountEur": "1200",
+      "description": "Постъпление по фактура 15",
+      "counterpartyName": "Клиент Пример ЕООД",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": null
+    },
+    {
+      "row": 7,
+      "bookedAt": "2026-05-09",
+      "amount": "300",
+      "direction": "out",
+      "currency": "BGN",
+      "amountEur": "153.387564",
+      "description": "Канцеларски материали",
+      "counterpartyName": "Офис Пример ООД",
+      "counterpartyIban": null,
+      "reference": null,
+      "accountRef": null
+    }
+  ],
+  "errors": [
+    {
+      "row": 6,
+      "reason": "direction_unknown",
+      "raw": "2026-05-08 | 99.9 | ? | EUR | Неясен ред | —"
+    }
+  ],
+  "total": 4
+}

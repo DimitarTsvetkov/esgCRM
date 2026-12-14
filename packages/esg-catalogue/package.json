@@ -1,0 +1,25 @@
+{
+  "name": "@esg/catalogue",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The Voluntary Standard (Delegated Regulation (EU) 2026/1560, Annex I) datapoint catalogue: questions, units, rules and completeness",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "catalogue:build": "tsx scripts/build.ts"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15",
+    "yaml": "^2.8.1"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "description": "Hand-calculated in workings.csv (Python decimal, independent of the engine). GWP100 AR6: CH4 fossil 29.8, CH4 non-fossil 27.0, N2O 273.",
+  "lineCount": 6,
+  "unfactoredCount": 2,
+  "totals": {
+    "scope1Kg": "162702.845700000",
+    "scope2LocationKg": "23400",
+    "scope2MarketKg": "44617.20",
+    "totalLocationKg": "186102.845700000",
+    "biogenicCo2Kg": "3494.4000000"
+  },
+  "lines": {
+    "A1": "131879.007360000",
+    "A2": "15090.054720000",
+    "A3": "15446.993220000",
+    "A4": "286.79040000",
+    "A5:location": "23400",
+    "A5:market": "44617.20"
+  },
+  "unfactored": [
+    {
+      "sourceId": "A6",
+      "reason": "unfactored"
+    },
+    {
+      "sourceId": "A7",
+      "reason": "unknown_category"
+    }
+  ]
+}

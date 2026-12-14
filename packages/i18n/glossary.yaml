@@ -1,0 +1,132 @@
+# Canonical BG/EN terms (docs/plan/07-i18n-bg-en.md §3). Use them exactly in messages, emails and PDFs.
+#
+#   en / bg     the canonical term
+#   avoid_bg    wrong or discouraged Bulgarian variants (checked automatically in messages/bg.json)
+#   avoid_en    wrong or discouraged English variants (checked automatically in messages/en.json)
+#   note        when to use it, or what still needs checking
+#
+# Matching is case-insensitive and on word stems, so "транзакци" catches every form of the word.
+
+terms:
+  - { en: "ESG report", bg: "ESG отчет" }
+  - {
+      en: "ESG Passport",
+      bg: "ESG паспорт",
+      note: 'Product name for the 1–2 page report. Never "Green Passport" (Directive 2024/825).',
+    }
+  - { en: "Sustainability reporting", bg: "Отчитане на устойчивостта" }
+  - { en: "Disclosure", bg: "Оповестяване" }
+  - { en: "Double materiality assessment", bg: "Двойна оценка на съществеността" }
+  - { en: "Material topic", bg: "Съществена тема" }
+  - { en: "Stakeholders", bg: "Заинтересовани страни" }
+  - { en: "Greenhouse gases (GHG)", bg: "Парникови газове (ПГ)" }
+  - { en: "Carbon footprint", bg: "Въглероден отпечатък", avoid_bg: ["карбонов отпечатък"] }
+  - { en: "Emissions", bg: "Емисии" }
+  - {
+      en: "Scope 1 / 2 / 3",
+      bg: "Обхват 1 / 2 / 3",
+      avoid_bg: ["скоуп", "обсег 1", "обсег 2", "обсег 3"],
+    }
+  - { en: "Direct emissions", bg: "Преки емисии", avoid_bg: ["директни емисии"] }
+  - { en: "Indirect emissions", bg: "Непреки емисии", avoid_bg: ["индиректни емисии"] }
+  - { en: "Emission factor", bg: "Емисионен фактор", avoid_bg: ["емисионен коефициент"] }
+  - { en: "CO₂ equivalent (CO₂e)", bg: "CO₂ еквивалент (CO₂e)" }
+  - { en: "Location-based", bg: "На база местоположение" }
+  - { en: "Market-based", bg: "На пазарна база" }
+  - { en: "Value chain", bg: "Верига на стойността" }
+  - { en: "Supply chain", bg: "Верига на доставки" }
+  - { en: "Supplier", bg: "Доставчик" }
+  - { en: "Energy consumption", bg: "Енергийно потребление" }
+  - { en: "Renewable energy", bg: "Възобновяема енергия" }
+  - { en: "Intensity (per revenue)", bg: "Интензитет (на приход)" }
+  - { en: "Base year", bg: "Базова година" }
+  - { en: "Target year", bg: "Целева година" }
+  - { en: "Reduction target", bg: "Цел за намаляване" }
+  - { en: "Action plan", bg: "План за действие" }
+  - { en: "Data completeness", bg: "Пълнота на данните" }
+  - { en: "Data quality", bg: "Качество на данните" }
+  - { en: "Evidence", bg: "Доказателство / Доказателства" }
+  - { en: "Data request", bg: "Заявка за данни" }
+  - { en: "Questionnaire", bg: "Въпросник" }
+  - { en: "Not applicable", bg: "Неприложимо" }
+  - { en: "Workforce / Own workforce", bg: "Работна сила / Собствена работна сила" }
+  - { en: "Work accident", bg: "Трудова злополука" }
+  - { en: "Gender pay gap", bg: "Разлика в заплащането по пол" }
+  - { en: "Collective agreement", bg: "Колективен трудов договор" }
+  - { en: "Anti-corruption", bg: "Противодействие на корупцията" }
+  - { en: "Policy", bg: "Политика" }
+  - { en: "Governance", bg: "Управление" }
+  - { en: "EU Taxonomy", bg: "Таксономия на ЕС" }
+  - { en: "Do no significant harm (DNSH)", bg: "Принцип „ненанасяне на значителни вреди“" }
+  - { en: "Key performance indicator (KPI)", bg: "Ключов показател за ефективност (КПЕ)" }
+  - {
+      en: "Assurance (limited)",
+      bg: "Изразяване на (ограничена) сигурност",
+      note: "Formal audit term",
+    }
+  - { en: "Third-party audit", bg: "Одит от трета страна" }
+  - { en: "Deforestation", bg: "Обезлесяване", note: "EUDR module" }
+  - {
+      en: "Due diligence statement",
+      bg: "Декларация за надлежна проверка",
+      note: "EUDR module [verify official BG wording]",
+    }
+  - { en: "Accounting firm", bg: "Счетоводна кантора / счетоводна фирма" }
+  - {
+      en: "Company (CRM account)",
+      bg: "Компания",
+      note: "A company in a partner, bank or buyer portfolio",
+    }
+  - { en: "Contact", bg: "Контакт" }
+  - { en: "Task", bg: "Задача" }
+  - { en: "Note", bg: "Бележка" }
+  - { en: "Stage", bg: "Етап" }
+  - { en: "Tag", bg: "Етикет", avoid_bg: ["таг"] }
+  - { en: "Relationship manager", bg: "Отговорник" }
+  - { en: "History (timeline)", bg: "История" }
+  - { en: "Unified Identification Code", bg: "ЕИК (Единен идентификационен код)" }
+  - { en: "Dashboard", bg: "Табло", avoid_bg: ["дашборд", "контролен панел"] }
+  - { en: "Upload", bg: "Качване", avoid_bg: ["ъплоуд"] }
+  - {
+      en: "Transactions",
+      bg: "Трансакции",
+      avoid_bg: ["транзакци"],
+      note: "Official BG spelling per БАН: трансакции",
+    }
+  - { en: "Review", bg: "Преглед" }
+  - { en: "Issue report", bg: "Издаване на отчет" }
+  - { en: "Verification code", bg: "Код за проверка" }
+  - { en: "Valid until", bg: "Валиден до" }
+  - { en: "Revoked", bg: "Анулиран" }
+
+# Claims the product must never make about a report unless a named third-party assurer has signed it
+# off in the system (CLAUDE.md rule 7, docs/plan/08-security-compliance-quality.md). Checked in both catalogues.
+forbidden_claims:
+  en:
+    [
+      "certified",
+      "carbon neutral",
+      "climate positive",
+      "net zero certified",
+      "verified report",
+      "verified by esg crm",
+      "esg certificate",
+      "eco-friendly",
+      "environmentally friendly",
+      "climate friendly",
+      "green company",
+      "green passport",
+    ]
+  bg:
+    [
+      "сертифициран",
+      "въглеродно неутрал",
+      "климатично позитив",
+      "верифициран",
+      "esg сертификат",
+      "екологично чист",
+      "природосъобраз",
+      "климатично благоприятн",
+      "зелена компания",
+      "зелен паспорт",
+    ]

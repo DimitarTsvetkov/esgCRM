@@ -1,0 +1,34 @@
+{
+  "name": "@esg/db",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Drizzle schema, migrations and RLS policies",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts"
+  },
+  "scripts": {
+    "lint": "eslint . && tsx scripts/migration-guard.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "tsx seed/run.ts",
+    "db:lock": "tsx scripts/migration-guard.ts --lock",
+    "db:check": "tsx scripts/migration-guard.ts",
+    "staff:role": "tsx scripts/staff-role.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.4",
+    "postgres": "^3.4.11"
+  },
+  "devDependencies": {
+    "@esg/auth": "workspace:*",
+    "@esg/billing": "workspace:*",
+    "@types/node": "^22.20.8",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "^4.23.15"
+  }
+}

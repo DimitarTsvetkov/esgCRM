@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+coverage
+pnpm-lock.yaml
+docs
+.claude
+*.docx
+README.md
+CLAUDE.md
+packages/db/migrations/meta
+storybook-static
+packages/ingest/__fixtures__
+packages/esg-catalogue/src/vs-2026.json

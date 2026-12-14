@@ -1,0 +1,102 @@
+{
+  "signature": "дата|вальор|референция|дебит|кредит|контрагент|iban на контрагента|основание",
+  "guess": {
+    "headerRow": 3,
+    "columnMap": {
+      "date": 0,
+      "amountMode": "split",
+      "debit": 3,
+      "credit": 4,
+      "counterparty": 5,
+      "counterpartyIban": 6,
+      "reference": 2,
+      "description": [
+        7
+      ]
+    },
+    "dateFormat": "dd.MM.yyyy",
+    "decimalSep": ",",
+    "defaultCurrency": "EUR"
+  },
+  "account": "BG80BNBG96611020345678",
+  "transactions": [
+    {
+      "row": 5,
+      "bookedAt": "2026-03-02",
+      "amount": "1250",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "1250",
+      "description": "Фактура 1001 дизелово гориво",
+      "counterpartyName": "„Транс Гориво“ ЕООД",
+      "counterpartyIban": "BG18RZBB91550123456789",
+      "reference": "FT2606100001",
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 6,
+      "bookedAt": "2026-03-02",
+      "amount": "8400",
+      "direction": "in",
+      "currency": "EUR",
+      "amountEur": "8400",
+      "description": "Плащане по фактура 77",
+      "counterpartyName": "Пример Търговия ООД",
+      "counterpartyIban": "BG27STSA93000012345678",
+      "reference": "FT2606100002",
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 7,
+      "bookedAt": "2026-03-05",
+      "amount": "3.6",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "3.6",
+      "description": "Кафе",
+      "counterpartyName": "Кафе Ъгъла ЕТ",
+      "counterpartyIban": null,
+      "reference": "FT2606400003",
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 8,
+      "bookedAt": "2026-03-05",
+      "amount": "3.6",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "3.6",
+      "description": "Кафе",
+      "counterpartyName": "Кафе Ъгъла ЕТ",
+      "counterpartyIban": null,
+      "reference": "FT2606400004",
+      "accountRef": "BG80BNBG96611020345678"
+    },
+    {
+      "row": 9,
+      "bookedAt": "2026-03-10",
+      "amount": "412.37",
+      "direction": "out",
+      "currency": "EUR",
+      "amountEur": "412.37",
+      "description": "Ел. енергия 02.2026 клиентски № 3100000000",
+      "counterpartyName": "Електро Мрежа АД",
+      "counterpartyIban": "BG96UNCR70001512345678",
+      "reference": "FT2606900005",
+      "accountRef": "BG80BNBG96611020345678"
+    }
+  ],
+  "errors": [
+    {
+      "row": 10,
+      "reason": "amount_invalid",
+      "raw": "11.03.2026 | 11.03.2026 | FT2607000006 | 12,5О |  | Банка такси |  | Месечна такса"
+    },
+    {
+      "row": 11,
+      "reason": "amount_missing",
+      "raw": "31.03.2026 | 31.03.2026 |  |  |  |  |  | Без движение"
+    }
+  ],
+  "total": 7
+}
